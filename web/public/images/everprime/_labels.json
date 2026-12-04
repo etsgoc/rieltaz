@@ -5,5 +5,11 @@
   "2bed-60-09sq-m": "2 Bedroom, 60.09 m²",
   "4bed-176-35sq-m": "4 Bedroom, 176.35 m²",
   "external": "External",
-  "facilities": "Facilities"
+  "facilities": "Facilities",
+  "birdseye-view": "Bird's eye view",
+  "material-units-type": "Materials by unit type",
+  "master-plan": "Master plan",
+  "master-plan/key-plan-ever-prime": "Master plan / KEY Plan - Ever Prime",
+  "master-plan/master-plan-in-brochure": "Master plan / Master Plan IN Brochure",
+  "master-plan/bird-eye-view": "Master plan / ฺbird EYE View"
 }
