@@ -1,0 +1,971 @@
+{
+ "files": {
+  "enhanced-enscape-2025-05-23-14-19-33-xgmIiz.webp": {
+   "id": "1mv-pcq1WEsy7td0hw5FIhtO_hrxgmIiz",
+   "md5": "aca87ef8307556d6debcda0452a6f56f"
+  },
+  "enhanced-enscape-2025-05-23-14-25-45-S3i69F.webp": {
+   "id": "19xAuxhWEhXsx2ZL3vuhdkZhylOS3i69F",
+   "md5": "384f49a489f7a6315683eaf2bcb166b7"
+  },
+  "enhanced-enscape-2025-05-23-14-54-13-SX2-Y1.webp": {
+   "id": "1M94-akR46oj8MKPDTPaHnc2JnHSX2-Y1",
+   "md5": "e4410d81f9abf90facb1bb45a2477ad0"
+  },
+  "enhanced-enscape-2025-05-24-14-47-56-1-PJNcj8.webp": {
+   "id": "18R7Qwm0LxnMU6Bw7kxhDojqIAIPJNcj8",
+   "md5": "774babfc7e78c2bee729f97014fccb6c"
+  },
+  "zone-a01-copy-Z_jUIg.webp": {
+   "id": "120o2TLcohM_oV1sXbXyWG2lvOTZ_jUIg",
+   "md5": "56737c2c25393199023870bd58557c6b"
+  },
+  "zone-a02-copy-cD9zah.webp": {
+   "id": "1Wd2KsfQpYI67CPxSiMlR9kqIdBcD9zah",
+   "md5": "ea5aa6090136e38d1aef2e02d6c4d8c3"
+  },
+  "zone-a03-copy-UYWkOO.webp": {
+   "id": "1STeL1wLO5fOH5oLUBRakA9JhuSUYWkOO",
+   "md5": "46a1cdd2bce44216e1b3e50591216e8d"
+  },
+  "zone-a04-copy-0E8_fF.webp": {
+   "id": "1YaWWgEcHAqoWcLaPzKZWuwUfD10E8_fF",
+   "md5": "c471051c8772ccc73473d2388a7ddaa3"
+  },
+  "zone-a05-1-2-W0cJc4.webp": {
+   "id": "1G81wNa5SD-5v0ETkFy25iOtxucW0cJc4",
+   "md5": "4509037384681a33ac4cb02968589fae"
+  },
+  "zone-apool-04-copy-HCKeas.webp": {
+   "id": "1joB4DtqImtoqY2hH0BP8SvLBipHCKeas",
+   "md5": "f6b16df9ccc41ccea5c766a4281589a6"
+  },
+  "zone-a-1-copy-pe2x8G.webp": {
+   "id": "1of16uZKul84nBhd94IO7aVibdjpe2x8G",
+   "md5": "f3930a4898b8e2bed60393a147f883a7"
+  },
+  "zone-b02-1-0IOTAt.webp": {
+   "id": "1Nav75D62JyFMrdGOygSIR8oE5Y0IOTAt",
+   "md5": "cbde8b042efcee9582dcf197ced682e6"
+  },
+  "zoneb01-1-nPsFBV.webp": {
+   "id": "1i-M2lz86Ko6sUdscXyvOGSbixunPsFBV",
+   "md5": "9c142f4e7cd467ad1661e742db0de447"
+  },
+  "facilities/24-hr-shop02-ieyF5F.webp": {
+   "id": "1fTRJt5bm4jAxjZRdnvfoqS4hHqieyF5F",
+   "md5": "562947609f716b2d456f98a41d2ae9c0"
+  },
+  "facilities/24-hr-shop-doNNTV.webp": {
+   "id": "1o4NFKdJiXeR3B-WOsM2818g50odoNNTV",
+   "md5": "8679104b31fbdf3a914feff11e608b3f"
+  },
+  "facilities/cafe01-ksAh8M.webp": {
+   "id": "1sO4IaJ28MSXriY0wmmL7ImCi6NksAh8M",
+   "md5": "9a4e080b7eca1803888a8996513be3c6"
+  },
+  "facilities/cafe02-54518c.webp": {
+   "id": "1erFv8hVndsFprAbeVoqwntkuaY54518c",
+   "md5": "303c2a97dd0c14e19f7c65d37f3bf9ce"
+  },
+  "facilities/cafe03-nM8gdy.webp": {
+   "id": "1A31_XbP818C9IYa0x89nhYOV-JnM8gdy",
+   "md5": "c9f8e7d1a13f7a32ad07c9cc9f336a1d"
+  },
+  "facilities/cafe04-_0NXZe.webp": {
+   "id": "17SroJl69scMzphacIaoljBFdI8_0NXZe",
+   "md5": "63ad52800bb72c8b1158abeade12b942"
+  },
+  "facilities/cold-and-hot-bN4tpy.webp": {
+   "id": "1UvGScDVIl8S9OhCVzlZ-xe057hbN4tpy",
+   "md5": "ce213bef71bba1b253dfca73cb3f3d75"
+  },
+  "facilities/enscape-2025-06-25-13-10-44-NrMk1N.webp": {
+   "id": "1RnWeX4gynwO16I9daiGwQ6_aYKNrMk1N",
+   "md5": "c3519217d4f1e6f5e5e999fa1d9f6fb0"
+  },
+  "facilities/lobby01-5e0EA2.webp": {
+   "id": "1N3hfbv1doG7Q3tcidEzUtKQnHW5e0EA2",
+   "md5": "58cb54b8d8c99e12aa5ff04f84ab764b"
+  },
+  "facilities/lobby02-1-Uyd9f2.webp": {
+   "id": "1vghdcO9F8WBHbId1S0XN_JZCzMUyd9f2",
+   "md5": "e3f356ecd8b8de2bbabb355a9c949959"
+  },
+  "facilities/lobby02-yYH9Fi.webp": {
+   "id": "1PMa-iZFKZ_L00guAzov3pOjZo_yYH9Fi",
+   "md5": "e9698bbc0368076337abd0f9c697e9bd"
+  },
+  "facilities/massage01-Q49Xo4.webp": {
+   "id": "1lgHnQvNIIRZTr3pdUu482ta4TPQ49Xo4",
+   "md5": "63fd924db84b401e8fef5d00552fa936"
+  },
+  "facilities/massage02-7psJej.webp": {
+   "id": "1hjUatbMxJ9L3MIp3Kpvz0MtK_17psJej",
+   "md5": "4970484735144e696c77e4b370e0d280"
+  },
+  "facilities/massage03-cJrMHf.webp": {
+   "id": "1gOtZc9N1qbOGM5udz-h5p76IxMcJrMHf",
+   "md5": "ac56cf433a1b8db49b65b7dee3e448da"
+  },
+  "facilities/sauna02-jErF6z.webp": {
+   "id": "1QTATQ7UxRilz68T9bhj9be9p0JjErF6z",
+   "md5": "e7d9914ad9dabade07c5fbac18c75384"
+  },
+  "facilities/spa-01-RcENl4.webp": {
+   "id": "10xnYSsvExDULaORyt-0nWSFRgGRcENl4",
+   "md5": "35aed96a765a4b29dca5ab9e1a21d870"
+  },
+  "facilities/spa-02-0vXfHp.webp": {
+   "id": "1uN8tqazdEB-qWNQEhaA2cMY_vx0vXfHp",
+   "md5": "e047d894e63c9cc050681c1d324beeee"
+  },
+  "facilities/yard-01-p7gLsW.webp": {
+   "id": "10M1jUnZysViLV6E4EYKUURVMXDp7gLsW",
+   "md5": "27e270843dc71ab34dc2e6c50c2777f7"
+  },
+  "facilities/yard-02-anutKs.webp": {
+   "id": "1FCvOJ2l5jGDwkkqTx4a9_nYRRGanutKs",
+   "md5": "a8c71a39a22c6ac9e72f6e9dba097a5a"
+  },
+  "facilities/24-hr-shop/enscape-2025-08-14-19-06-57-iEixz4.webp": {
+   "id": "14pMBW7OHta2EyAulcrvBsRsdmuiEixz4",
+   "md5": "b217002202b56a3bfcf4a739ec7c2dc8"
+  },
+  "facilities/24-hr-shop/enscape-2025-08-14-19-07-48-kxdiz5.webp": {
+   "id": "192rbmvQdzfIL_MLhSvrvS1Jpawkxdiz5",
+   "md5": "131f64c8d471889ebb57121923f2c602"
+  },
+  "facilities/caef-and-restuarant/cafe01-f8MF4-.webp": {
+   "id": "1VbVPFyz3g2hGsoWqR9ciI6A9uYf8MF4-",
+   "md5": "9332faffe43914d834c42d6ee2abea72"
+  },
+  "facilities/caef-and-restuarant/cafe02-IMrMK9.webp": {
+   "id": "16ZzXjxuMrtnrjGf-nPDkAqesXpIMrMK9",
+   "md5": "636981dba16121d47afc8e8318e352dc"
+  },
+  "facilities/caef-and-restuarant/cafe03-Eoc3XH.webp": {
+   "id": "1m5ZpkcmnDGJkeBLE2KdFBUvOd2Eoc3XH",
+   "md5": "5eb949abf9ffcbd3f50ce025e8171a56"
+  },
+  "facilities/caef-and-restuarant/cafe04-fSBfVp.webp": {
+   "id": "1xPDgLZH_6OvGItihzOhL0c9g_6fSBfVp",
+   "md5": "729d83a60b9026b159f3368224089228"
+  },
+  "facilities/co-working-space/enscape-2025-08-14-17-55-26-phNYIN.webp": {
+   "id": "13EvxMz6ioH-hcw8b5FxYIyYENMphNYIN",
+   "md5": "98b90665cc5aec7cbb43d30d20ed0136"
+  },
+  "facilities/co-working-space/enscape-2025-08-14-18-17-33-VaRl6L.webp": {
+   "id": "1paDqGV0XLsX-U01SjBG3V8R1dkVaRl6L",
+   "md5": "c58bd6d05b938ab115a70c417839aa97"
+  },
+  "facilities/co-working-space/enscape-2025-08-14-18-21-09-VEosu_.webp": {
+   "id": "11TTR6EsMIH2831W1Mk8t9n3DCKVEosu_",
+   "md5": "0585cbf02a1cbfa349030fac31f43f7e"
+  },
+  "facilities/co-working-space/enscape-2025-08-14-18-22-45-1ko2WR.webp": {
+   "id": "1Rnwm2uNfaUHmPPte6UgXaDCsNV1ko2WR",
+   "md5": "0606a9295f540369513cc0d92bf31225"
+  },
+  "facilities/co-working-space/enscape-2025-08-14-18-33-36-Nr50Ow.webp": {
+   "id": "1l62rygFPsntdj6EHe6iFpvbHSYNr50Ow",
+   "md5": "d06c04a2e4cc82f80ad868f302e3f341"
+  },
+  "facilities/cold-and-hot-bath/cold-and-hot02-xO9spB.webp": {
+   "id": "120mLBdLcLQoWBCHxgWLkQMUlGVxO9spB",
+   "md5": "5938b9b740300d083ff766dc5f970d00"
+  },
+  "facilities/cold-and-hot-bath/cold-and-hot03-0Ni_LK.webp": {
+   "id": "19nMD7jj3FQjjV9Kq3Dgbett02i0Ni_LK",
+   "md5": "b14fc0bf45c41e0430c979fcdccc7015"
+  },
+  "facilities/cold-and-hot-bath/cold-and-hot-MC7GRr.webp": {
+   "id": "1MaE68rlsIEmbsRAeiBwEUIG9drMC7GRr",
+   "md5": "c9fca8a3594c6405ee6fa3e22f60e3c1"
+  },
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-13-56-11-FLFpKw.webp": {
+   "id": "1GUU6kUsKGHwPfd6-hbGuJbbj_pFLFpKw",
+   "md5": "43bb58146ef0ff29adff32fcdd425cce"
+  },
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-14-08-29-4dXF7C.webp": {
+   "id": "1p8wkWpLTqCXq4cev9uGLivYr3N4dXF7C",
+   "md5": "4e059d436adbdc6c70368cb1e2031bf2"
+  },
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-14-14-14-Y8dX82.webp": {
+   "id": "1HLXalOlrl8DNK657F9Y2wEsrhTY8dX82",
+   "md5": "404e57d2b5aa29d6a75187a69b7f5411"
+  },
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-14-15-48-1QZ_UF.webp": {
+   "id": "1gMNQnTYVQUenMx1xcHHBuCM0Cf1QZ_UF",
+   "md5": "770dc72d12ce63b20bd71fb4b5a34aa2"
+  },
+  "facilities/fitness/fitness-01-tknIYB.webp": {
+   "id": "1EaqAIpp7vwfKnEvnwE_nQHtMF_tknIYB",
+   "md5": "ba6e1303dd2237d245ea2479b62d00e2"
+  },
+  "facilities/fitness/fitness-02-7BTvhC.webp": {
+   "id": "1Vu0gUr1pSLe8QsprS6YugeMNNn7BTvhC",
+   "md5": "b2ef3cc13018ca48824da69c94ad6f06"
+  },
+  "facilities/fitness/fitness-03-5TNecc.webp": {
+   "id": "1EK2m7XKffQobEXWGOb8LEhZGwH5TNecc",
+   "md5": "4c2f9a5aba73e6ac482a102a7a320223"
+  },
+  "facilities/fitness/fitness-04-R6TT_O.webp": {
+   "id": "1VV88Osp8FsbyysJ_vpLxlPRFeRR6TT_O",
+   "md5": "25defcb6ac69557bbb9129c473972875"
+  },
+  "facilities/kids-club/enscape-2025-08-14-15-37-17-W1pSNG.webp": {
+   "id": "1BsrBWndpzMBdlstogGRgBXgGygW1pSNG",
+   "md5": "0c0f7ba4f79d18e7603994b13add4365"
+  },
+  "facilities/kids-club/enscape-2025-08-14-15-39-02-6XFceJ.webp": {
+   "id": "1QXBPCoipFd_3QR5gBlhfR-_-cJ6XFceJ",
+   "md5": "ac70dd7d72b9189b091ef9bcd2cdbb33"
+  },
+  "facilities/kids-club/enscape-2025-08-14-15-40-34-hASvkI.webp": {
+   "id": "1MWqC_bhvxQyF2Qh6kOwbFUnYYlhASvkI",
+   "md5": "59fbc47c407ed0985eb8dfe52a66fa7e"
+  },
+  "facilities/kids-club/enscape-2025-08-14-15-43-07-WFweQB.webp": {
+   "id": "179IvHKp9_zhDEs3PP4Xsju0t3CWFweQB",
+   "md5": "541663df4e8eb40d0b9b135f12541968"
+  },
+  "facilities/kids-playground/enscape-2025-07-01-11-36-17-NVh0AH.webp": {
+   "id": "1Q0RO627jTOyMMRyHLvNBcpPOW7NVh0AH",
+   "md5": "275c3f6fb38cad2676a3bc985cf2dd74"
+  },
+  "facilities/kids-playground/enscape-2025-07-01-11-39-42-XKJEFK.webp": {
+   "id": "1xGRvEKsWdAXSdNE7PgqFnTRKSnXKJEFK",
+   "md5": "5ea880c564d42ba9f7b855b58b45a396"
+  },
+  "facilities/kids-playground/enscape-2025-07-31-14-17-27-Q6gf9J.webp": {
+   "id": "1yiMG-0U70G1WwP_6Hs__GY_46VQ6gf9J",
+   "md5": "52989603563a2563b8fcdd5708f20cd5"
+  },
+  "facilities/kids-playground/enscape-2025-07-31-14-18-31-yP6dnA.webp": {
+   "id": "1_JnwZUTL0pNxKiG0KCGkbp0TOoyP6dnA",
+   "md5": "d52cb25d3fed5fad6109175918dd8c06"
+  },
+  "facilities/kids-playground/playgrounds-yQo4RI.webp": {
+   "id": "118tJfDwgOvPvxIp5ky1k7siodnyQo4RI",
+   "md5": "d703dce10370dc0d6653d80325aa5e86"
+  },
+  "facilities/library/enscape-2025-08-16-18-08-48-bqzGxv.webp": {
+   "id": "1hLHc1wTEZw7IEKl8VHO1e7gLLzbqzGxv",
+   "md5": "37f0a0d18cf92a40679548f09a9ac2bc"
+  },
+  "facilities/library/enscape-2025-08-16-18-34-51-A4hLsU.webp": {
+   "id": "14OYIPw1BS-Q76EIJindhAFDs1nA4hLsU",
+   "md5": "1a2f661d8da0f736be619e16db79d37e"
+  },
+  "facilities/library/enscape-2025-08-16-18-37-22-pHYFex.webp": {
+   "id": "1x5LU6f3TyIGZs0UIZFRSE0ZYgkpHYFex",
+   "md5": "ae822d21bfd64fc4466b671de3548032"
+  },
+  "facilities/library/enscape-2025-08-16-18-52-16-50jVya.webp": {
+   "id": "1_nGTCNR7-cwqk76GXBY9v_VqBb50jVya",
+   "md5": "589c2c0aff40e6bc91fa2ee759f087f1"
+  },
+  "facilities/library/enscape-2025-08-16-18-54-00-IGstiA.webp": {
+   "id": "1y-FXhkHrydRcKjH9rYNmlB4ggbIGstiA",
+   "md5": "3da71ac77cf0c8687f07edbe6e563f7b"
+  },
+  "facilities/lobby/enscape-2025-05-24-13-55-33-P-y2hq.webp": {
+   "id": "1SGlbKz-nH0MKwf3sJBu1_ehYM6P-y2hq",
+   "md5": "db4b902fb2c2334441208a12251d201d"
+  },
+  "facilities/lobby/enscape-2025-05-24-13-57-51-p5KRop.webp": {
+   "id": "1uRgTKqZD-oKzk7M9TaDfoNNMVjp5KRop",
+   "md5": "31521b2e99353d6bd3523fc0103c891e"
+  },
+  "facilities/lobby/lobby01-J8oboI.webp": {
+   "id": "1fGvb1RFDe1nCQJUAtWmrUiVFgWJ8oboI",
+   "md5": "963260188c936396940d33c03f202e26"
+  },
+  "facilities/lobby/zone-a-lobby-copy-VSSWin.webp": {
+   "id": "1ipT847SXU0EpqnjddgX8eWtpfDVSSWin",
+   "md5": "5516f02a194cfe2c3ace12e7c7e7de08"
+  },
+  "facilities/massage-and-spa/enscape-2025-07-31-17-17-31-44ScYj.webp": {
+   "id": "1uXme1GzGCrjI6bfZf3YF5-Nr_c44ScYj",
+   "md5": "42c963c05949c1a9511e8d7a09a8f11a"
+  },
+  "facilities/massage-and-spa/enscape-2025-07-31-17-20-39-iqmXVo.webp": {
+   "id": "1JumY4FrwbNwLPBaPlBfQBVLDFYiqmXVo",
+   "md5": "9ba897c1733d5f865098bbcbb756d743"
+  },
+  "facilities/massage-and-spa/massage02-prIYFr.webp": {
+   "id": "1lazw3p2RfrvpgBwLjUnYDoHQCcprIYFr",
+   "md5": "8231f1cfb95b93eb5cede2781e678fbe"
+  },
+  "facilities/massage-and-spa/massage03-toaNB3.webp": {
+   "id": "1rN9sTgfn-a7emn3D2kPv8G8g2LtoaNB3",
+   "md5": "27426c4f2c13c02ecf385073119cf6ee"
+  },
+  "facilities/massage-and-spa/spa-01-eP86GW.webp": {
+   "id": "1mIuup9BtdaNLEdB3m5sHhQjJ_ueP86GW",
+   "md5": "831e276c09d3f31cbc9895feaa4820a6"
+  },
+  "facilities/massage-and-spa/spa-02-6Cv_3X.webp": {
+   "id": "1eoaMVXC304Nd0erth81sXAO_Q06Cv_3X",
+   "md5": "f828924ae9af384908428199a2410e3c"
+  },
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-49-22-74VQnR.webp": {
+   "id": "18hkZDdLhJ5TtS-Ogf5xFMlKsiO74VQnR",
+   "md5": "d218dbb36d211e417317fe5d1edb1e60"
+  },
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-50-21-Ix_Zwb.webp": {
+   "id": "12NC30mtHn9MAih3ieUi7DVxzrxIx_Zwb",
+   "md5": "f957e6ee6216637eeeda668205f351c8"
+  },
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-52-05-urClIm.webp": {
+   "id": "1pReZZYc_1bxJvp5uabo-n0MFZburClIm",
+   "md5": "6acfa10a04658b3979403e8a76721df9"
+  },
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-52-36-8PWduZ.webp": {
+   "id": "1OdoxfLty3erTSoPhZs1n4eFx7Z8PWduZ",
+   "md5": "ab33ab24f52751e0caa9ea4db587205f"
+  },
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-54-32-evQEy8.webp": {
+   "id": "1wyVvD-3GdnfxvG6pa2NNG20HojevQEy8",
+   "md5": "cbb500e25a1a046dfd523980c3eca7d2"
+  },
+  "facilities/parking/enscape-2025-07-02-15-43-38-PuFfuS.webp": {
+   "id": "1cShhLOm63OF5pPrQP-JbFMZ39lPuFfuS",
+   "md5": "7d34f9cdb69b02ec53ffee32a590f514"
+  },
+  "facilities/parking/enscape-2025-07-02-16-18-19-W9vAgQ.webp": {
+   "id": "16sqQFbEuy3N3Bzzk7mOCMRhvbFW9vAgQ",
+   "md5": "dde9f2d3b31e1404fb2c9d1aba8c5772"
+  },
+  "facilities/salon/enscape-2025-08-14-14-23-06-BOinDw.webp": {
+   "id": "1nhRyaJbEUSvUK3AizaM4k-VoytBOinDw",
+   "md5": "027f523e89e2262cede5ebf78e90654e"
+  },
+  "facilities/salon/enscape-2025-08-14-14-26-45-rfxykE.webp": {
+   "id": "1WLDWCbS9HL6OLRbAjdCFRTcdI_rfxykE",
+   "md5": "89b3474acb15167eee5e092e8b5b4c28"
+  },
+  "facilities/salon/enscape-2025-08-14-14-29-31-RhccZx.webp": {
+   "id": "1Ba-mkt9xYluCKzOxsGy7a0t56dRhccZx",
+   "md5": "eb4282dcdb6bc9e8a60fdd2e25689737"
+  },
+  "facilities/salon/enscape-2025-08-14-14-30-08-bs_DJ1.webp": {
+   "id": "1k4aedFTIE6w5jGzmTHw2oHVQm9bs_DJ1",
+   "md5": "1a69e306c544a67db7f795f8c469f18f"
+  },
+  "facilities/salon/enscape-2025-08-14-14-30-56-0hKHPr.webp": {
+   "id": "13xhXaBfrXFZLa_6M5Tazz0inNS0hKHPr",
+   "md5": "2d47c9fb1e16554428e46c7381b25f3e"
+  },
+  "facilities/salon/enscape-2025-08-14-14-32-56-K0obci.webp": {
+   "id": "1VadD1ymA49WN5FZ-04SKVldtfiK0obci",
+   "md5": "d1e7321b490169a8dc6c9556870d2005"
+  },
+  "facilities/sauna-and-ice-bath/enscape-2025-06-25-13-10-44-_ZUs-i.webp": {
+   "id": "1OUAfrTGvem17ssI6VQHkGJ9q-G_ZUs-i",
+   "md5": "06afddb81c5ca7e7e03d5fe83467864b"
+  },
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-13-51-23-W7ocic.webp": {
+   "id": "1LgJS3mhh5-Ztu20vQUvMmPkyqKW7ocic",
+   "md5": "f289453ca6bddb71bc4443f9d80f50d2"
+  },
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-13-53-04-_hSqh7.webp": {
+   "id": "1D2cc5c3Fg4s64qarLvBiBllUVh_hSqh7",
+   "md5": "ed5f22737f20d21ebabcf4c335309a30"
+  },
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-15-55-07-iFOR6Y.webp": {
+   "id": "18hLro6Z0AS2nu-FT0u69pGqtR1iFOR6Y",
+   "md5": "2d1e7e9ce7e4fe70d459d6027dc247e7"
+  },
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-16-20-06-w1Ww9L.webp": {
+   "id": "1SjlHjj3EnnD6t-Cz9jUUBb-q0Zw1Ww9L",
+   "md5": "7b12324f1279494764d9da67f94b2965"
+  },
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-16-23-49-lE9stP.webp": {
+   "id": "1gD8UtjOfi1cslmdCGf-v0aOKPXlE9stP",
+   "md5": "c607a0ca4488780434e8b70c666f645b"
+  },
+  "facilities/yard/enscape-2025-07-31-16-29-16-gZHHZ7.webp": {
+   "id": "1eJ8hEV7NelbIK03OF5gvZsIBfGgZHHZ7",
+   "md5": "4e11c71687ce7cb5a7e589ef7162fd11"
+  },
+  "facilities/yard/enscape-2025-07-31-16-30-06-oeS-wl.webp": {
+   "id": "1vEXEOh5lCJ0ERWd7WuHh57JY36oeS-wl",
+   "md5": "3df7ea12335714ce6d74abbdcea3e62a"
+  },
+  "facilities/yard/enscape-2025-07-31-16-31-19-3nRftg.webp": {
+   "id": "1OPXFYRsLx3eGWaDXJy_vSmJTYJ3nRftg",
+   "md5": "052058d52d0881ea5b16aa27a86039a4"
+  },
+  "facilities/yard/enscape-2025-07-31-16-36-07-UeM2le.webp": {
+   "id": "1Maj0o1zJWbo1D2u3u3OICcNjw-UeM2le",
+   "md5": "2ad4551192281b8d631d57e57acdd333"
+  },
+  "facilities/yard/yard-01-g_KUzj.webp": {
+   "id": "1dx0dpCJqGnExcSx4f3IOaCEKuug_KUzj",
+   "md5": "2f71f830fa83f28ec7423c80bd775f57"
+  },
+  "facilities/yard/yard-02-6UinbK.webp": {
+   "id": "1bVKDk8OcrJSwX9q6ysnj5Ft7sg6UinbK",
+   "md5": "e7e439ae3b99ae2fc5083e0508c73423"
+  },
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-23-14-19-33-pRnP1v.webp": {
+   "id": "1abellRQBIHYdrxK-G7hV4HeovEpRnP1v",
+   "md5": "6f3b93b328f554e70c03e8fd37821140"
+  },
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-23-14-25-45--3p7nB.webp": {
+   "id": "119SaBnxue925cLyykLJ_BrpD4U-3p7nB",
+   "md5": "ce7d606117897873e1971416d434e6f7"
+  },
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-23-14-54-13-n9-jG_.webp": {
+   "id": "1upu5p7ERWYlC-ukkx_Exy3eLCcn9-jG_",
+   "md5": "a2842b0e52b8c222e9d327640cba728f"
+  },
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-24-14-47-56-1-yjuD1N.webp": {
+   "id": "12UqoehEbJf-QzeG_p__kcGcz0xyjuD1N",
+   "md5": "3aa0e911e80b9667504089d54cdd9799"
+  },
+  "perspective/exterior/day-scene/zone-a01-copy-45Juph.webp": {
+   "id": "1ycE1VYGlls5gBvPO3Le_rPeR5X45Juph",
+   "md5": "5fb7d27d29a2a8e659cdefff964f720b"
+  },
+  "perspective/exterior/day-scene/zone-a02-copy-X8F_aJ.webp": {
+   "id": "1DockdNQ0V2UxyZrjbTnbsMUvYaX8F_aJ",
+   "md5": "3f340e404d18dcee5b954ce695c738fa"
+  },
+  "perspective/exterior/day-scene/zone-a03-copy-dZw_Q7.webp": {
+   "id": "10KSsMVz2kwn7fJp9hksGhndmzEdZw_Q7",
+   "md5": "5010fee8b0c04f7af0f167e0902d42df"
+  },
+  "perspective/exterior/day-scene/zone-a04-copy-iRpbpz.webp": {
+   "id": "1ChH-rAG2Rmmh0mViPw7t0YO-uUiRpbpz",
+   "md5": "86821310eac0ddbd892442116dda1813"
+  },
+  "perspective/exterior/day-scene/zone-a05-1-2-H4ULyH.webp": {
+   "id": "1vr6enEZ1k0m88uheGkCNGRLu0lH4ULyH",
+   "md5": "633be7fd88f06d12ce98302702e2bc6e"
+  },
+  "perspective/exterior/day-scene/zone-apool-04-copy-ITLCVU.webp": {
+   "id": "1O5JR0VWSdjQiA8im3hZtd5dCHVITLCVU",
+   "md5": "9e98765bf1131f34941783c7ef556fb6"
+  },
+  "perspective/exterior/day-scene/zone-a-1-copy-WjZnAp.webp": {
+   "id": "16JmSvHmZ7Fl0Tr7u8kt2GytTrtWjZnAp",
+   "md5": "0ac65bb7eb7c67c20085643b398890a8"
+  },
+  "perspective/exterior/day-scene/zone-b02-1-dihQA2.webp": {
+   "id": "1GVkKKloAh52-Lp4dwf-bvbSey6dihQA2",
+   "md5": "086f28c1abe1fe555c7a0903717e571d"
+  },
+  "perspective/exterior/day-scene/zoneb01-1-YQMp5C.webp": {
+   "id": "1ZkQY5N-phw5eEsQsYjIe2ErbigYQMp5C",
+   "md5": "5892767db0a92322e14b48dff751ba16"
+  },
+  "perspective/exterior/isomatric/enscape-2025-05-30-14-43-08-copy-BDa1zS.webp": {
+   "id": "1hFZHfiegydCHcE3KRFtcL44-JCBDa1zS",
+   "md5": "3527612a5a7c265a976ad22925f1e34a"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/1545-2-4tdLma.webp": {
+   "id": "1osWOSw-PsZ4wX7nIB3varv6Utl4tdLma",
+   "md5": "7723241aa05a2f9bc34dc1ab9666440c"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/enscape-2025-06-10-13-47-54-1-uS4lVn.webp": {
+   "id": "1_WukdzWwEpo-XB7rcuqBN8NrowuS4lVn",
+   "md5": "71b5e491779ce8358a64f011cbcf4054"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-intower-2-copy-1-H8KyE2.webp": {
+   "id": "1f2oW0t1qbG9enKFp_VFv3OjjALH8KyE2",
+   "md5": "aeb70abad8fb7cfc828ff3b7f23e72f9"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-night-pool03-2-22-aehqe-.webp": {
+   "id": "1sNxK4el6Bo-o5OixUgy7E9AapSaehqe-",
+   "md5": "27123a02f6fc750ea4a0ce23ca0dbff9"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-night-pool-copy-2--5_xZi.webp": {
+   "id": "1tPFJa_7e6qYbj07tGCQNfD7hrS-5_xZi",
+   "md5": "f1bf96d128b1465048101c7b532c76bb"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-top-view02-1mLtur.webp": {
+   "id": "1jFyWy1D3hiDid_dpAnHCvt1dGk1mLtur",
+   "md5": "5a1065c34c39cee50b8ee68570d89df3"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-b04-copy-hAY6Ja.webp": {
+   "id": "1oqWzP2g8V1iV4JAACPo-AxvJy2hAY6Ja",
+   "md5": "18aaf347b8015434dd8682a5b4d3812d"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-b05-TswBhW.webp": {
+   "id": "1WPZ6llZfQ0LfkZLYwux5JPuUUBTswBhW",
+   "md5": "71baafccf153103f1735b95e9d15811f"
+  },
+  "perspective/exterior/night-scene/color-tone-option-01/zone-b-copy-VOlKqW.webp": {
+   "id": "1epfg_1m0SEiPU3i7AqpRgt9_soVOlKqW",
+   "md5": "f96113032d17938c4480780f878f4c2a"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/exterior03-9WzHIm.webp": {
+   "id": "10zH64jMV-aTiTbTt36c3mMHMWy9WzHIm",
+   "md5": "a2748fa1a4e7f0b3dab164f8d814d2ea"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/pool-a-top-view-02-ErB5Ah.webp": {
+   "id": "1Qheo-3iRNKQaMLak-3M7ViUxnGErB5Ah",
+   "md5": "29e60bd796f9d8be9a119c6390f72bec"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/pool-a-top-view-GKES0p.webp": {
+   "id": "1K7VxnYhfYcwcKpaBtJgn5QdqBCGKES0p",
+   "md5": "deff4da9b81ae2d1eca71558e8201e8a"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/pool-a-aXKAyX.webp": {
+   "id": "1WuUxbXiMzGU3qmCgZpODNK4qtWaXKAyX",
+   "md5": "64449e526ab992de20793189bf89764f"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/pool-zone-a03-Gwmo52.webp": {
+   "id": "1naDSiCL3Ye4_FpgcZ4hGUIuAQTGwmo52",
+   "md5": "94006e7a538399db8331ab5eaacdd4d3"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-02-aIjMwG.webp": {
+   "id": "1MR3pAcv4hHHnzPWX8ZzBIfFGA_aIjMwG",
+   "md5": "d88296e8610dafaea50fbd2c24ca43dc"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-pool02-Vyb7hZ.webp": {
+   "id": "16WvTFwFvUQjHIeDu0nhuHiTcTpVyb7hZ",
+   "md5": "7fa2f22ddbc23c27a0d52efe6c03e984"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-pool03-iu5qK6.webp": {
+   "id": "1Zg9pzXTWUCMRg2ttnxwhbAOZbIiu5qK6",
+   "md5": "a1148b43344ec44179963a4f14806b42"
+  },
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-_cotld.webp": {
+   "id": "1yG2lmNrqBGRzzQRKT3QT1ux1Ae_cotld",
+   "md5": "5e322f57d47f926e49a9591508477383"
+  },
+  "perspective/facility/fitness/night-scense/enscape-2025-05-28-17-00-35-1-B5yjwu.webp": {
+   "id": "1EGWNZH3plUZNkLhYfiO-UJURETB5yjwu",
+   "md5": "c7b0fa72ca17f04b852f378f8ac56305"
+  },
+  "perspective/facility/fitness/night-scense/enscape-2025-05-28-17-17-42-RBbVdh.webp": {
+   "id": "1YYEZ_38B29mRsQFbcRgMh-5pqpRBbVdh",
+   "md5": "aeae62f0778b03974b22749f03389bb2"
+  },
+  "perspective/facility/fitness/night-scense/enscape-2025-05-28-17-20-48-2-KZ-j.webp": {
+   "id": "1Sxa5RHNDKgxX4F_7wqujdoxard2-KZ-j",
+   "md5": "cd32dde29e0a597efa9069a986819705"
+  },
+  "perspective/facility/fitness/night-scense/enscape-2025-06-10-11-25-09-XMT_Me.webp": {
+   "id": "1iNmEt7QH7NOMko6Ygo52jMOJxvXMT_Me",
+   "md5": "5b66a2895f7c7184212445e6aa8821a7"
+  },
+  "perspective/facility/lobby/enscape-2025-05-24-13-55-33-o3v2Vy.webp": {
+   "id": "1b3DyWdPHulLW_W6ahOCEsh9LAMo3v2Vy",
+   "md5": "f0b98c794e0b94f854551e74260e7f44"
+  },
+  "perspective/facility/lobby/enscape-2025-05-24-13-57-51-PF5Z9S.webp": {
+   "id": "1Pd8zwNHU3SCaxHLJiMqFSae5HbPF5Z9S",
+   "md5": "8b2136d4ac3501aba7cc9a3cd70b4177"
+  },
+  "perspective/facility/lobby/zone-a-lobby-copy-YuoeoF.webp": {
+   "id": "16mx6XtywWFULjAq08xP2B99qSWYuoeoF",
+   "md5": "c70435335909eddefd9298cc2620ecf7"
+  },
+  "perspective/facility/spa-caef-and-restuarant/exterior/enscape-2025-06-24-16-53-37-2y5tnO.webp": {
+   "id": "1jKxF9h2LIUU-b8rwUyTwNkAtLi2y5tnO",
+   "md5": "6571fdfff5351844a56a1dd8b88ac639"
+  },
+  "perspective/facility/spa-caef-and-restuarant/exterior/enscape-2025-06-24-17-45-13-RtH8z3.webp": {
+   "id": "1VTTcq5iBMfvAdX5Cj2beG2XD3gRtH8z3",
+   "md5": "02296fae24c9812ae510651a299a1913"
+  },
+  "perspective/facility/spa-caef-and-restuarant/exterior/exterior01-FKuhwq.webp": {
+   "id": "15nFb3kSC5W9sN0Yw5HfwjLG1djFKuhwq",
+   "md5": "97a0a2d4731230a5fd2b0ec052964657"
+  },
+  "perspective/facility/spa-caef-and-restuarant/exterior/outtdoor01-XZA-A5.webp": {
+   "id": "1csfnzMUf3lnZuhj16-Kx1fzoBWXZA-A5",
+   "md5": "3fdeb7c525569042148435270858cba5"
+  },
+  "perspective/facility/spa-caef-and-restuarant/exterior/outtdoor02-E0KC4t.webp": {
+   "id": "1e5xxCCJs_d44DusxHp2lUxC3bME0KC4t",
+   "md5": "28c04b8193db16df30d387f6df3bb07c"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/24-hr-shop/24-hr-shop02-p4U16T.webp": {
+   "id": "1KlPZQQa8vGh1-NEWS1BSne8b88p4U16T",
+   "md5": "2a2f96b82330085c91c1fe4724842c84"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/24-hr-shop/24-hr-shop-2mz4DG.webp": {
+   "id": "1pU20ur3mQD2E5v9GQcL2IAH6-X2mz4DG",
+   "md5": "0ce2d616efbd2fb99c7fc8bd7132f583"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/lobby/lobby01-LjNH8W.webp": {
+   "id": "1VgCnJN6NDMOAJYlNwE9mqC2HY3LjNH8W",
+   "md5": "2b77ca01f5f1f5da58eb5c0caf3a7148"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/lobby/lobby02-1-1PbODr.webp": {
+   "id": "1YnyCSbruRMsXkHbvty90nBiRGj1PbODr",
+   "md5": "46d0d4fc89c2d664c4d57cd2bd9a6129"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/lobby/lobby02-q8x7lJ.webp": {
+   "id": "1zQBqQCCtL6IxXuhFfIswzkqqsPq8x7lJ",
+   "md5": "2a00746e5ecac6ac291b78af8b3e5f7f"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/massage-and-spa/massage01-gg2t7J.webp": {
+   "id": "1sBii4fedZxaMBk8bjukt0Mx4kvgg2t7J",
+   "md5": "c4043d523e3fe2de18d6275aa53c8790"
+  },
+  "perspective/facility/spa-caef-and-restuarant/interior/sauna-and-ice-bath/sauna02-PfqS3L.webp": {
+   "id": "1oli6nHVhmq9RZ3_vfcYzpZBEa-PfqS3L",
+   "md5": "722bfb9d68f43dbb7537b5625f0ceab3"
+  },
+  "perspective/interior-units-type/d04-g6OXon.webp": {
+   "id": "1zjbE9dHA_awm4HFoGyVvrY75pXg6OXon",
+   "md5": "43566f5af980affe5e65de0cd1a0fb91"
+  },
+  "perspective/interior-units-type/dr01-i0QhOX.webp": {
+   "id": "1SpCD34_s25JGSdRAMcj_Lewdxui0QhOX",
+   "md5": "0bc4e77f97433377e0862a3e63916ec9"
+  },
+  "perspective/interior-units-type/dr03-5UlBRK.webp": {
+   "id": "146-1tF1C0ZyPW3_1JkaMixC6gv5UlBRK",
+   "md5": "e92a0d24eea24983204aed9417446c14"
+  },
+  "perspective/interior-units-type/dr05-3gkGRG.webp": {
+   "id": "1k9LipSj7rSUVugLd1bpf8ty5nh3gkGRG",
+   "md5": "41117261fb183ed6fac69a4ee8027d91"
+  },
+  "perspective/interior-units-type/dr-02-AAtLvJ.webp": {
+   "id": "1DxzNLEjMW14tW017oBwjp77k9OAAtLvJ",
+   "md5": "519ae3a307e45fcdee86ac76fb0bf64e"
+  },
+  "perspective/interior-units-type/1-bedroom/01-jtk7_p.webp": {
+   "id": "1XSISrsz5pHND20DxpnBzyX6t5Ajtk7_p",
+   "md5": "94eaff0c312fc2eba3e2b30850162695"
+  },
+  "perspective/interior-units-type/1-bedroom/02-yW2XB4.webp": {
+   "id": "1zq1PyjFY3Jf9KaLnuip2E1A_K2yW2XB4",
+   "md5": "b3a704865b6101d8ba1cfe453197a21c"
+  },
+  "perspective/interior-units-type/1-bedroom/03-SG3s8R.webp": {
+   "id": "16wp1YxFpjUtK5VJuKKDBh5bdiDSG3s8R",
+   "md5": "d400aa3c7f01bdf0b4d8a87ee60f9dc9"
+  },
+  "perspective/interior-units-type/1-bedroom/04-lNSlNQ.webp": {
+   "id": "1qBv6tDrSE_iuAG_ItHy7igmisSlNSlNQ",
+   "md5": "12bc4f4b08e8e57dd7b628b152c945ee"
+  },
+  "perspective/interior-units-type/1-bedroom/05-0cnYsR.webp": {
+   "id": "1e67Y9D_LQpGFwo35GYY2lNZ3Bq0cnYsR",
+   "md5": "4d88c8c333b030e26f252bd10f3450ba"
+  },
+  "perspective/interior-units-type/1-bedroom/06-vZRRgA.webp": {
+   "id": "1uprWDQ1rVa9haquvjLpnfGrWRivZRRgA",
+   "md5": "c1cb8f92f2d5e74ea3ac692f5f26f37e"
+  },
+  "perspective/interior-units-type/1-bedroom/07-Aqltbk.webp": {
+   "id": "1WPXddOve3ztIGNHqUgE2G8zZQ2Aqltbk",
+   "md5": "d2efee507656161ee9d9ac2590415bcd"
+  },
+  "perspective/interior-units-type/1-bedroom/08-VSUBzE.webp": {
+   "id": "1hFQIxR8gZP4FIGsYKwgsJ5OrsZVSUBzE",
+   "md5": "51b844f1981c4a70f3d058627c9ca0c4"
+  },
+  "perspective/interior-units-type/1-bedroom/09-XRYva2.webp": {
+   "id": "17qiRzsaPhJVulttuYOlMfljuXsXRYva2",
+   "md5": "5709a920c485be1e0b012212c5f72af4"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/01-u2UdMq.webp": {
+   "id": "1L3tych85aU7p_EdJPISQFRsfnku2UdMq",
+   "md5": "aed64dc6fda90527aacae12c482748b4"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/02-V4SzMl.webp": {
+   "id": "1lM8Y6_re04BLb3jMcsLZDlL4n-V4SzMl",
+   "md5": "eb00fe4f176bd8d5e57ab3505999ba9b"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/03-LBszVz.webp": {
+   "id": "1ZF8YXeJuIGofm4LOKZijNN53RJLBszVz",
+   "md5": "2fc8b71a7b7832d4bdbe7218dc40fabb"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/04-YC6pFc.webp": {
+   "id": "1GwQDEFH6RuXJ5HIRTOjqwxxslMYC6pFc",
+   "md5": "0339747cbac0ce8b0c2a8c06be4f67b3"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/05-ZfRxie.webp": {
+   "id": "11PPPC3uxEHFsmA1OYQWovnN35TZfRxie",
+   "md5": "b41af97ccb1c1a9daed12ec10e6e3b7b"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/06--Fwjtj.webp": {
+   "id": "1tDiUlAgSBo6oFSv_j8wUmAm2Mk-Fwjtj",
+   "md5": "ed35e66b4b1b79881609b45e1c1fa41b"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/07-t4laOR.webp": {
+   "id": "1joqnFT7oi-vQMT7Ns6ki3YnKqXt4laOR",
+   "md5": "9de80d8dfb05edbc28dcefa87c47eb9b"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/08-MJPsa4.webp": {
+   "id": "10-kpt5XzeB1onTHA-5glsiRV3vMJPsa4",
+   "md5": "716808cd37c281b5a7e69ccbacee4236"
+  },
+  "perspective/interior-units-type/1-bedroom-plus/09-OB_ndG.webp": {
+   "id": "1oGbUfXaN3pnIZ86ArIsyayiB3sOB_ndG",
+   "md5": "ff0d75aec2f4dbeb32aa8fce4129346f"
+  },
+  "perspective/interior-units-type/2-bedroom/06-IPWd-D.webp": {
+   "id": "1w7n1Dufx5FshS03Ab43yBzut21IPWd-D",
+   "md5": "e3537a823cf6bcf186695323f42e3412"
+  },
+  "perspective/interior-units-type/2-bedroom/07-TaBb--.webp": {
+   "id": "1euNHIGqOtQ0Q_CkcKbOWEMsdhoTaBb--",
+   "md5": "63aa8955e41865cee151bb68b97b1644"
+  },
+  "perspective/interior-units-type/2-bedroom/08-Mbbhx_.webp": {
+   "id": "1WpkW7kPtdRic6o2cW8WksDM_rjMbbhx_",
+   "md5": "14a1e1bb8fb858006c11c808de857c9d"
+  },
+  "perspective/interior-units-type/2-bedroom/09-1W28Wo.webp": {
+   "id": "1vzTLkaEmG5qZptSf-bcyy3iihb1W28Wo",
+   "md5": "bd31d1c0589091a4f6b9b4710c2810c5"
+  },
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-15-37-22-pgv5o4.webp": {
+   "id": "1zOsSBg5bb1yeySuqa6nQjfoGyMpgv5o4",
+   "md5": "9c02bd6ebad741a6b1a06a1c323f0dae"
+  },
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-15-51-55-mcvUXY.webp": {
+   "id": "1R0I2xii9L_sqqAs2SGB4ogSQK8mcvUXY",
+   "md5": "e2b491e922cacb5ffb936c983ee80e90"
+  },
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-15-58-39-P_KNyb.webp": {
+   "id": "1Qgu3knrsVTuHsNQztEGAZjBpsWP_KNyb",
+   "md5": "c5ee2dd8e9299e194cefc40810449b6e"
+  },
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-17-58-31-6-B9cn.webp": {
+   "id": "1YWuQO69i2bqgVIpXloJyuofdMa6-B9cn",
+   "md5": "e6ef7436ec985493a2648b89e5d2d7d8"
+  },
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-18-03-54-3jFxY8.webp": {
+   "id": "1gZfBQEkMg_oWhqah480JxUolO33jFxY8",
+   "md5": "16fef3ebb34c83fa0b7826c31769cc93"
+  },
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-25-36-6MNUMK.webp": {
+   "id": "1xKtxFxNE915FtOsPMDPnbTcflt6MNUMK",
+   "md5": "1dbf34bc0e0315d4d68f9ce3b7d9a0c8"
+  },
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-31-50-bn5H0N.webp": {
+   "id": "1nUYaM5-hNOjVm5IL6pSO1hltwsbn5H0N",
+   "md5": "3ccafb9372881c6d438df2baaf0a07fc"
+  },
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-38-30-f4jTdt.webp": {
+   "id": "1AmW4PmzkiJOqwNM77hnoFk99Huf4jTdt",
+   "md5": "496b40859d9cafe367bfcbcc42cbfcf2"
+  },
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-46-35-9XPtwK.webp": {
+   "id": "11j9fUX3ZPtTGl_9cTlBPDTgeF59XPtwK",
+   "md5": "bd56d6065e549d717e149b1f3349f508"
+  },
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-16-15-16-eRO1uz.webp": {
+   "id": "13ZM9B_etgHHKtALHDQiWMRJAGYeRO1uz",
+   "md5": "469e752ccd1447d273ff5849b4160788"
+  },
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-18-01-11-hQdgc3.webp": {
+   "id": "13s6M595U6MooLsgwGCAHMdlr9UhQdgc3",
+   "md5": "f9703f58da2aac1018c23e852adb09d1"
+  },
+  "master-plan/master-plan-the-trees-residence-8W23fS.webp": {
+   "id": "1AYrlv5sUDdSPvpxcEsTbkyTtYQ8W23fS",
+   "md5": "adf382a188901de08b10017dff022b7d"
+  }
+ },
+ "order": [
+  "enhanced-enscape-2025-05-23-14-19-33-xgmIiz.webp",
+  "enhanced-enscape-2025-05-23-14-25-45-S3i69F.webp",
+  "enhanced-enscape-2025-05-23-14-54-13-SX2-Y1.webp",
+  "enhanced-enscape-2025-05-24-14-47-56-1-PJNcj8.webp",
+  "zone-a01-copy-Z_jUIg.webp",
+  "zone-a02-copy-cD9zah.webp",
+  "zone-a03-copy-UYWkOO.webp",
+  "zone-a04-copy-0E8_fF.webp",
+  "zone-a05-1-2-W0cJc4.webp",
+  "zone-apool-04-copy-HCKeas.webp",
+  "zone-a-1-copy-pe2x8G.webp",
+  "zone-b02-1-0IOTAt.webp",
+  "zoneb01-1-nPsFBV.webp",
+  "facilities/24-hr-shop02-ieyF5F.webp",
+  "facilities/24-hr-shop-doNNTV.webp",
+  "facilities/cafe01-ksAh8M.webp",
+  "facilities/cafe02-54518c.webp",
+  "facilities/cafe03-nM8gdy.webp",
+  "facilities/cafe04-_0NXZe.webp",
+  "facilities/cold-and-hot-bN4tpy.webp",
+  "facilities/enscape-2025-06-25-13-10-44-NrMk1N.webp",
+  "facilities/lobby01-5e0EA2.webp",
+  "facilities/lobby02-1-Uyd9f2.webp",
+  "facilities/lobby02-yYH9Fi.webp",
+  "facilities/massage01-Q49Xo4.webp",
+  "facilities/massage02-7psJej.webp",
+  "facilities/massage03-cJrMHf.webp",
+  "facilities/sauna02-jErF6z.webp",
+  "facilities/spa-01-RcENl4.webp",
+  "facilities/spa-02-0vXfHp.webp",
+  "facilities/yard-01-p7gLsW.webp",
+  "facilities/yard-02-anutKs.webp",
+  "facilities/24-hr-shop/enscape-2025-08-14-19-06-57-iEixz4.webp",
+  "facilities/24-hr-shop/enscape-2025-08-14-19-07-48-kxdiz5.webp",
+  "facilities/caef-and-restuarant/cafe01-f8MF4-.webp",
+  "facilities/caef-and-restuarant/cafe02-IMrMK9.webp",
+  "facilities/caef-and-restuarant/cafe03-Eoc3XH.webp",
+  "facilities/caef-and-restuarant/cafe04-fSBfVp.webp",
+  "facilities/co-working-space/enscape-2025-08-14-17-55-26-phNYIN.webp",
+  "facilities/co-working-space/enscape-2025-08-14-18-17-33-VaRl6L.webp",
+  "facilities/co-working-space/enscape-2025-08-14-18-21-09-VEosu_.webp",
+  "facilities/co-working-space/enscape-2025-08-14-18-22-45-1ko2WR.webp",
+  "facilities/co-working-space/enscape-2025-08-14-18-33-36-Nr50Ow.webp",
+  "facilities/cold-and-hot-bath/cold-and-hot02-xO9spB.webp",
+  "facilities/cold-and-hot-bath/cold-and-hot03-0Ni_LK.webp",
+  "facilities/cold-and-hot-bath/cold-and-hot-MC7GRr.webp",
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-13-56-11-FLFpKw.webp",
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-14-08-29-4dXF7C.webp",
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-14-14-14-Y8dX82.webp",
+  "facilities/cold-and-hot-bath/enscape-2025-07-31-14-15-48-1QZ_UF.webp",
+  "facilities/fitness/fitness-01-tknIYB.webp",
+  "facilities/fitness/fitness-02-7BTvhC.webp",
+  "facilities/fitness/fitness-03-5TNecc.webp",
+  "facilities/fitness/fitness-04-R6TT_O.webp",
+  "facilities/kids-club/enscape-2025-08-14-15-37-17-W1pSNG.webp",
+  "facilities/kids-club/enscape-2025-08-14-15-39-02-6XFceJ.webp",
+  "facilities/kids-club/enscape-2025-08-14-15-40-34-hASvkI.webp",
+  "facilities/kids-club/enscape-2025-08-14-15-43-07-WFweQB.webp",
+  "facilities/kids-playground/enscape-2025-07-01-11-36-17-NVh0AH.webp",
+  "facilities/kids-playground/enscape-2025-07-01-11-39-42-XKJEFK.webp",
+  "facilities/kids-playground/enscape-2025-07-31-14-17-27-Q6gf9J.webp",
+  "facilities/kids-playground/enscape-2025-07-31-14-18-31-yP6dnA.webp",
+  "facilities/kids-playground/playgrounds-yQo4RI.webp",
+  "facilities/library/enscape-2025-08-16-18-08-48-bqzGxv.webp",
+  "facilities/library/enscape-2025-08-16-18-34-51-A4hLsU.webp",
+  "facilities/library/enscape-2025-08-16-18-37-22-pHYFex.webp",
+  "facilities/library/enscape-2025-08-16-18-52-16-50jVya.webp",
+  "facilities/library/enscape-2025-08-16-18-54-00-IGstiA.webp",
+  "facilities/lobby/enscape-2025-05-24-13-55-33-P-y2hq.webp",
+  "facilities/lobby/enscape-2025-05-24-13-57-51-p5KRop.webp",
+  "facilities/lobby/lobby01-J8oboI.webp",
+  "facilities/lobby/zone-a-lobby-copy-VSSWin.webp",
+  "facilities/massage-and-spa/enscape-2025-07-31-17-17-31-44ScYj.webp",
+  "facilities/massage-and-spa/enscape-2025-07-31-17-20-39-iqmXVo.webp",
+  "facilities/massage-and-spa/massage02-prIYFr.webp",
+  "facilities/massage-and-spa/massage03-toaNB3.webp",
+  "facilities/massage-and-spa/spa-01-eP86GW.webp",
+  "facilities/massage-and-spa/spa-02-6Cv_3X.webp",
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-49-22-74VQnR.webp",
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-50-21-Ix_Zwb.webp",
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-52-05-urClIm.webp",
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-52-36-8PWduZ.webp",
+  "facilities/outdoor-theater-outdoor-bbq/enscape-2025-08-06-09-54-32-evQEy8.webp",
+  "facilities/parking/enscape-2025-07-02-15-43-38-PuFfuS.webp",
+  "facilities/parking/enscape-2025-07-02-16-18-19-W9vAgQ.webp",
+  "facilities/salon/enscape-2025-08-14-14-23-06-BOinDw.webp",
+  "facilities/salon/enscape-2025-08-14-14-26-45-rfxykE.webp",
+  "facilities/salon/enscape-2025-08-14-14-29-31-RhccZx.webp",
+  "facilities/salon/enscape-2025-08-14-14-30-08-bs_DJ1.webp",
+  "facilities/salon/enscape-2025-08-14-14-30-56-0hKHPr.webp",
+  "facilities/salon/enscape-2025-08-14-14-32-56-K0obci.webp",
+  "facilities/sauna-and-ice-bath/enscape-2025-06-25-13-10-44-_ZUs-i.webp",
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-13-51-23-W7ocic.webp",
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-13-53-04-_hSqh7.webp",
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-15-55-07-iFOR6Y.webp",
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-16-20-06-w1Ww9L.webp",
+  "facilities/sauna-and-ice-bath/enscape-2025-07-31-16-23-49-lE9stP.webp",
+  "facilities/yard/enscape-2025-07-31-16-29-16-gZHHZ7.webp",
+  "facilities/yard/enscape-2025-07-31-16-30-06-oeS-wl.webp",
+  "facilities/yard/enscape-2025-07-31-16-31-19-3nRftg.webp",
+  "facilities/yard/enscape-2025-07-31-16-36-07-UeM2le.webp",
+  "facilities/yard/yard-01-g_KUzj.webp",
+  "facilities/yard/yard-02-6UinbK.webp",
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-23-14-19-33-pRnP1v.webp",
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-23-14-25-45--3p7nB.webp",
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-23-14-54-13-n9-jG_.webp",
+  "perspective/exterior/day-scene/enhanced-enscape-2025-05-24-14-47-56-1-yjuD1N.webp",
+  "perspective/exterior/day-scene/zone-a01-copy-45Juph.webp",
+  "perspective/exterior/day-scene/zone-a02-copy-X8F_aJ.webp",
+  "perspective/exterior/day-scene/zone-a03-copy-dZw_Q7.webp",
+  "perspective/exterior/day-scene/zone-a04-copy-iRpbpz.webp",
+  "perspective/exterior/day-scene/zone-a05-1-2-H4ULyH.webp",
+  "perspective/exterior/day-scene/zone-apool-04-copy-ITLCVU.webp",
+  "perspective/exterior/day-scene/zone-a-1-copy-WjZnAp.webp",
+  "perspective/exterior/day-scene/zone-b02-1-dihQA2.webp",
+  "perspective/exterior/day-scene/zoneb01-1-YQMp5C.webp",
+  "perspective/exterior/isomatric/enscape-2025-05-30-14-43-08-copy-BDa1zS.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/1545-2-4tdLma.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/enscape-2025-06-10-13-47-54-1-uS4lVn.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-intower-2-copy-1-H8KyE2.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-night-pool03-2-22-aehqe-.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-night-pool-copy-2--5_xZi.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-a-top-view02-1mLtur.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-b04-copy-hAY6Ja.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-b05-TswBhW.webp",
+  "perspective/exterior/night-scene/color-tone-option-01/zone-b-copy-VOlKqW.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/exterior03-9WzHIm.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/pool-a-top-view-02-ErB5Ah.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/pool-a-top-view-GKES0p.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/pool-a-aXKAyX.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/pool-zone-a03-Gwmo52.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-02-aIjMwG.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-pool02-Vyb7hZ.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-pool03-iu5qK6.webp",
+  "perspective/exterior/night-scene/color-tone-option-02/zone-b-_cotld.webp",
+  "perspective/facility/fitness/night-scense/enscape-2025-05-28-17-00-35-1-B5yjwu.webp",
+  "perspective/facility/fitness/night-scense/enscape-2025-05-28-17-17-42-RBbVdh.webp",
+  "perspective/facility/fitness/night-scense/enscape-2025-05-28-17-20-48-2-KZ-j.webp",
+  "perspective/facility/fitness/night-scense/enscape-2025-06-10-11-25-09-XMT_Me.webp",
+  "perspective/facility/lobby/enscape-2025-05-24-13-55-33-o3v2Vy.webp",
+  "perspective/facility/lobby/enscape-2025-05-24-13-57-51-PF5Z9S.webp",
+  "perspective/facility/lobby/zone-a-lobby-copy-YuoeoF.webp",
+  "perspective/facility/spa-caef-and-restuarant/exterior/enscape-2025-06-24-16-53-37-2y5tnO.webp",
+  "perspective/facility/spa-caef-and-restuarant/exterior/enscape-2025-06-24-17-45-13-RtH8z3.webp",
+  "perspective/facility/spa-caef-and-restuarant/exterior/exterior01-FKuhwq.webp",
+  "perspective/facility/spa-caef-and-restuarant/exterior/outtdoor01-XZA-A5.webp",
+  "perspective/facility/spa-caef-and-restuarant/exterior/outtdoor02-E0KC4t.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/24-hr-shop/24-hr-shop02-p4U16T.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/24-hr-shop/24-hr-shop-2mz4DG.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/lobby/lobby01-LjNH8W.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/lobby/lobby02-1-1PbODr.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/lobby/lobby02-q8x7lJ.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/massage-and-spa/massage01-gg2t7J.webp",
+  "perspective/facility/spa-caef-and-restuarant/interior/sauna-and-ice-bath/sauna02-PfqS3L.webp",
+  "perspective/interior-units-type/d04-g6OXon.webp",
+  "perspective/interior-units-type/dr01-i0QhOX.webp",
+  "perspective/interior-units-type/dr03-5UlBRK.webp",
+  "perspective/interior-units-type/dr05-3gkGRG.webp",
+  "perspective/interior-units-type/dr-02-AAtLvJ.webp",
+  "perspective/interior-units-type/1-bedroom/01-jtk7_p.webp",
+  "perspective/interior-units-type/1-bedroom/02-yW2XB4.webp",
+  "perspective/interior-units-type/1-bedroom/03-SG3s8R.webp",
+  "perspective/interior-units-type/1-bedroom/04-lNSlNQ.webp",
+  "perspective/interior-units-type/1-bedroom/05-0cnYsR.webp",
+  "perspective/interior-units-type/1-bedroom/06-vZRRgA.webp",
+  "perspective/interior-units-type/1-bedroom/07-Aqltbk.webp",
+  "perspective/interior-units-type/1-bedroom/08-VSUBzE.webp",
+  "perspective/interior-units-type/1-bedroom/09-XRYva2.webp",
+  "perspective/interior-units-type/1-bedroom-plus/01-u2UdMq.webp",
+  "perspective/interior-units-type/1-bedroom-plus/02-V4SzMl.webp",
+  "perspective/interior-units-type/1-bedroom-plus/03-LBszVz.webp",
+  "perspective/interior-units-type/1-bedroom-plus/04-YC6pFc.webp",
+  "perspective/interior-units-type/1-bedroom-plus/05-ZfRxie.webp",
+  "perspective/interior-units-type/1-bedroom-plus/06--Fwjtj.webp",
+  "perspective/interior-units-type/1-bedroom-plus/07-t4laOR.webp",
+  "perspective/interior-units-type/1-bedroom-plus/08-MJPsa4.webp",
+  "perspective/interior-units-type/1-bedroom-plus/09-OB_ndG.webp",
+  "perspective/interior-units-type/2-bedroom/06-IPWd-D.webp",
+  "perspective/interior-units-type/2-bedroom/07-TaBb--.webp",
+  "perspective/interior-units-type/2-bedroom/08-Mbbhx_.webp",
+  "perspective/interior-units-type/2-bedroom/09-1W28Wo.webp",
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-15-37-22-pgv5o4.webp",
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-15-51-55-mcvUXY.webp",
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-15-58-39-P_KNyb.webp",
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-17-58-31-6-B9cn.webp",
+  "perspective/interior-units-type/2-bedroom/enscape-2025-06-26-18-03-54-3jFxY8.webp",
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-25-36-6MNUMK.webp",
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-31-50-bn5H0N.webp",
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-38-30-f4jTdt.webp",
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-15-46-35-9XPtwK.webp",
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-16-15-16-eRO1uz.webp",
+  "perspective/interior-units-type/2-bedroom-plus/enscape-2025-06-26-18-01-11-hQdgc3.webp",
+  "master-plan/master-plan-the-trees-residence-8W23fS.webp"
+ ]
+}
