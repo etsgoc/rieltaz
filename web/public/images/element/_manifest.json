@@ -1,0 +1,826 @@
+{
+ "files": {
+  "external/anocha-gym-cafe-healthy-fruit-3-a07q_z.webp": {
+   "id": "1gSfieicje8NIkMgfilHx0pz9Bpa07q_z",
+   "md5": "f5f56b969548fe4eea102193ab6d30bd"
+  },
+  "external/entrance-cgwc6B.webp": {
+   "id": "1fJ7VeG4B-wPIpvO9WHy3Wa3QfWcgwc6B",
+   "md5": "56dfdff3f123a4a7e1c8534c801c4844"
+  },
+  "external/overview-1-kb6dVM.webp": {
+   "id": "1cMT1KG6tbpxOz_BU7AQIkMGnzpkb6dVM",
+   "md5": "a63b986845c0e08d81899df7c4fb622a"
+  },
+  "external/overview-tennis-court-Rw0ykw.webp": {
+   "id": "1wXmz4rqvBrbSYllI9Fuf5xLNMyRw0ykw",
+   "md5": "d80deccfd66a9dc2c925155d2f1e3fd0"
+  },
+  "external/poolside-1-sY0ErE.webp": {
+   "id": "1zYmBfKGkHbIECd6pGueE8XynsYsY0ErE",
+   "md5": "b4b20a0f4ce5d113c472bb9f72fa4549"
+  },
+  "external/poolside-2-Y-aMDg.webp": {
+   "id": "1brqka8QnJffDXF1AVgv_XZ3TzmY-aMDg",
+   "md5": "f0cf925b2a88a492e4333bb01f53effb"
+  },
+  "facilities/beauty-salon-nail-spa-1-6dDysb.webp": {
+   "id": "1b9GIYdvnHvGEpF0k38LLSg2d5s6dDysb",
+   "md5": "d4f0e75912e303543d7c88db8c3ad7ac"
+  },
+  "facilities/beauty-salon-nail-spa-3-d3-ozJ.webp": {
+   "id": "1XxQGKfniEQaQ_orUANH_BbN7V5d3-ozJ",
+   "md5": "f2da15e7d548f9c84a3891f4c276c047"
+  },
+  "facilities/beauty-salon-nail-spa-2-ZKCOh3.webp": {
+   "id": "1snhOCNmtS3sHPgCEzQWyogA6H7ZKCOh3",
+   "md5": "5cebf665d1576e0d705d2057f18f0be5"
+  },
+  "facilities/beauty-salon-nail-spa-4-71BESI.webp": {
+   "id": "1bdDwsi-autOMc60w9pMnG6Xpkl71BESI",
+   "md5": "350ae66cd4b5a6d615d87783cab5e7e6"
+  },
+  "facilities/beauty-salon-nail-space-with-massage-KiF0zs.webp": {
+   "id": "10QyAqfuQRSkWkFF0AUlxTwUcObKiF0zs",
+   "md5": "cc61294db96da7730bb1b6a034a9b3ee"
+  },
+  "facilities/business-hub-1-yu7vRc.webp": {
+   "id": "1gufjyovtYlIoeJHsHqbS-FDWFRyu7vRc",
+   "md5": "69f6fe8d544eee9d2ced3809917219d7"
+  },
+  "facilities/business-hub-2-o1i85P.webp": {
+   "id": "1tB1D7RzGoOKcEnoXg6U8LsX1ZNo1i85P",
+   "md5": "ed22f0402963d8010f427b366dd1f1ac"
+  },
+  "facilities/business-hub-3-yuoa_E.webp": {
+   "id": "1JjlYQ1-ExbzgiPElu3kLzVv_tjyuoa_E",
+   "md5": "b08dc9af1888b0bc02444777c05c3937"
+  },
+  "facilities/business-hub-4-zYwHhz.webp": {
+   "id": "1bCZZ9DCHsbNbxf5o1tXzI6nxC8zYwHhz",
+   "md5": "d5c6dc541aecad09b6b5b3c7fcd467c6"
+  },
+  "facilities/business-hub-5-KfDttF.webp": {
+   "id": "1orwMeAXlmsamAcrXMBRqZyygNsKfDttF",
+   "md5": "bd5263e74ec410eea786585496036c1d"
+  },
+  "facilities/cafe-1-5kRUKT.webp": {
+   "id": "1Uhvw_ui1M6QTzAqET8izaXj4tm5kRUKT",
+   "md5": "0d41fddaa7b19c8df22b4d76488dea85"
+  },
+  "facilities/cafe-2-ixxhxm.webp": {
+   "id": "1XuW0fIp7fefJ8GqXYAC4Ay6Jr_ixxhxm",
+   "md5": "2c27e2739bfa55bd8d675f00eb24c54f"
+  },
+  "facilities/cafe-3-HBA0er.webp": {
+   "id": "1BGYTC-fFAm67x4b0qwkJKZd0sgHBA0er",
+   "md5": "c348ad72c8138f97a167d66718c37616"
+  },
+  "facilities/cafe-4-2Bnba5.webp": {
+   "id": "1oDvZ4UMSzgLiQcvq5b2EorfZrQ2Bnba5",
+   "md5": "86ae69e271582ce9381dfb0dcf68bc81"
+  },
+  "facilities/co-kitchen-space-1-aVrGfD.webp": {
+   "id": "1OeeAVqhx0X1kGYY7aykWLhF03GaVrGfD",
+   "md5": "2783bb6f7f39e6a2032b2a14f5e03080"
+  },
+  "facilities/co-kitchen-space-2-59QnPH.webp": {
+   "id": "1NCIP8qom2sMpBwepPwCvkAWOZZ59QnPH",
+   "md5": "c4688977e03cb47bd8b9289dbb41c5c0"
+  },
+  "facilities/co-kitchen-space-3-g_-yeT.webp": {
+   "id": "1_ghlYzxXSJckW2OPvK8LCNRtrmg_-yeT",
+   "md5": "4c39db7319dfcd42351f6411abb82ba8"
+  },
+  "facilities/co-kitchen-space-4-I-8fFq.webp": {
+   "id": "1xi1sNHtXrCQOVuOWkv__TnMbvaI-8fFq",
+   "md5": "0052fa2fe7b94700d467dfd2ad72fdf2"
+  },
+  "facilities/fitness-centre-1-KBn2Ta.webp": {
+   "id": "1NrsZVCHjjL42_8zT3SONBDwv6XKBn2Ta",
+   "md5": "f4cfc8dcd0253892187bc7d1fc1c6e7d"
+  },
+  "facilities/fitness-centre-2-B_h3hc.webp": {
+   "id": "1UlBGXfaERafAsoifc2EEF1Jqx-B_h3hc",
+   "md5": "58697956f7158ffe70e15e17d583999f"
+  },
+  "facilities/kids-playground-1-aU7HU4.webp": {
+   "id": "1Pku_Eo5R8Y9DI3lWZM6R6ff_EVaU7HU4",
+   "md5": "1c574f5284c9e4ea53de5280e855c296"
+  },
+  "facilities/kids-playground-2-3xOcM7.webp": {
+   "id": "1BT23bbUsQjgwhvVTXduv2rQjuI3xOcM7",
+   "md5": "232b674ef514583c2d00674a6cd339b1"
+  },
+  "facilities/kids-playground-3-9NEVgn.webp": {
+   "id": "1zMh4eq4N6voou0ME7QzfmZ5f9R9NEVgn",
+   "md5": "2ac4430db9067d05836966537a9afe70"
+  },
+  "facilities/kids-playground-4-FW06Xq.webp": {
+   "id": "1yiEjFmEi_LcbJGw3eloef1jNtgFW06Xq",
+   "md5": "d015e7d913fa3a2147fed76079b08520"
+  },
+  "facilities/lobby-1-K-js-5.webp": {
+   "id": "1V3BmOZjaRq4-UgkOwuReIUjwGjK-js-5",
+   "md5": "82352722ae7561910dbd977e14385395"
+  },
+  "facilities/lobby-2-g81GWQ.webp": {
+   "id": "1KleM_aybyZj2pRozkA7ZTQYtOTg81GWQ",
+   "md5": "a98cc3ca3ff3287d830b5366e45f1fed"
+  },
+  "facilities/muay-thai-boxing-gym-1-Jt0jsv.webp": {
+   "id": "1OwctJGO8Yu7dd9uwYP3Oqbzj1AJt0jsv",
+   "md5": "3e34bf5a2e73d40e32780c1aa53c98c2"
+  },
+  "facilities/muay-thai-boxing-gym-2-Jvy7My.webp": {
+   "id": "1vFzyz6nqu7Pn0cD2Fg5mhFzc_jJvy7My",
+   "md5": "e149f849ce967dbcf4e54bfb85dfd5a5"
+  },
+  "facilities/pool-1-tV9c_F.webp": {
+   "id": "1ufjn3cZlEq_Ar_HHhGFsSSSsR_tV9c_F",
+   "md5": "3cb6676e7126b79ae985d48f143a647c"
+  },
+  "facilities/sauna-1-xkiwtM.webp": {
+   "id": "1OwqLvN_Anz6fccm-3-a8RQGkbjxkiwtM",
+   "md5": "8361ef9aefec9288f1573c5887223dc5"
+  },
+  "facilities/sauna-2-pxFBYS.webp": {
+   "id": "1E7s5bq3o_HwjNyo3dr9W1VOVsUpxFBYS",
+   "md5": "b91dc7957d291f3f7d883711fa70cbf4"
+  },
+  "facilities/sauna-3-P3K4J0.webp": {
+   "id": "1CYgtDYEAqxV_5l8AHxX6n6mJ4AP3K4J0",
+   "md5": "7e6146e8edfb1796d2a50cc11563ee7f"
+  },
+  "ph-c1/ph-c-74-15-sq-m-1-noLxJW.webp": {
+   "id": "1UZrT5nWByob73IK0RITgpfAsZwnoLxJW",
+   "md5": "ba277df982af990960454583a7e4ae41"
+  },
+  "ph-c1/ph-c-74-15-sq-m-2-4_q3wo.webp": {
+   "id": "1I9UdRmAxmugJ-jvTjNLVKhYtaC4_q3wo",
+   "md5": "05624427a0043a2e52b6775a526ddd18"
+  },
+  "ph-c1/ph-c-74-15-sq-m-3-3REPNL.webp": {
+   "id": "1BqcFad4mW3xjwG6Wfcy3mm4jf03REPNL",
+   "md5": "43a250c73eb0a30fbd43ac49ac10c011"
+  },
+  "ph-c1/ph-c-74-15-sq-m-4-Ao3ixq.webp": {
+   "id": "1cTM9SpLEfIvwtpTzFqhal8KJ3MAo3ixq",
+   "md5": "3b5abbb64d740ade0cc5f7ba8b6e0681"
+  },
+  "ph-c1/ph-c-74-15-sq-m-5-Y_hinT.webp": {
+   "id": "1h1F8ARZMW-Bhltw3mLbjAsBD50Y_hinT",
+   "md5": "99a7321160a61e1453c499fc7c8fed92"
+  },
+  "ph-c2/ph-c-92-61-sq-m-1-Wx4vPJ.webp": {
+   "id": "1bb1bpPYODUgPMbgstJtzDQEBhCWx4vPJ",
+   "md5": "dced08d8330946b969b3da6984ad1603"
+  },
+  "ph-c2/ph-c-92-61-sq-m-2-rGsQk4.webp": {
+   "id": "1N0fftuYADR9nH8CC9sTguxw5NcrGsQk4",
+   "md5": "e6f8a70967064f16a79fad65108d1e40"
+  },
+  "ph-c2/ph-c-92-61-sq-m-3-KCz8l-.webp": {
+   "id": "1cjhaCnPeDzPXwgu6ZSPMLoAO3sKCz8l-",
+   "md5": "7f61c467d476a9751d78c77d551c594b"
+  },
+  "ph-c2/ph-c-92-61-sq-m-4-aGWvqL.webp": {
+   "id": "1zOx0YjrU0UEepIgiXGhbLgw4WbaGWvqL",
+   "md5": "35dd6cd3c12f45cbf6e5c8d1a5efc5cb"
+  },
+  "ph-c2/ph-c-92-61-sq-m-5-tgwzxF.webp": {
+   "id": "1UD58q8bD9RkgYKoEhrZMYfNTbVtgwzxF",
+   "md5": "98ca7326835a2bcc13dd8457cce55457"
+  },
+  "ph-c2/ph-c-92-61-sq-m-6-YnNqj8.webp": {
+   "id": "1X9vSUb6kqGKTVsrMci564muHJJYnNqj8",
+   "md5": "0f8ac44f673fe2417c3ae71becd49108"
+  },
+  "ph-c2/ph-c-92-61-sq-m-7-XRy1rM.webp": {
+   "id": "1B_c26mh27qroWmUEbpQmLh8uJcXRy1rM",
+   "md5": "927e9c14d3c90e0544d6217fda66c95e"
+  },
+  "ph-d/ph-d-124-74-sq-m-1-PPopZz.webp": {
+   "id": "1ezB1hNwjIACvCVS2lNDfdVL_KvPPopZz",
+   "md5": "d1c3a724b5b2546d872b5f615b4a70f8"
+  },
+  "ph-d/ph-d-124-74-sq-m-2-xJPz2l.webp": {
+   "id": "1JEi38m156r9yz4v_yf2GX-861ExJPz2l",
+   "md5": "7e3f9d58155111e074c927624c1ab203"
+  },
+  "ph-d/ph-d-124-74-sq-m-3-7rQFMF.webp": {
+   "id": "1qof_W3bcqazSIeq-LAoWwUMuSY7rQFMF",
+   "md5": "d27a95ffc5d4bdbd611afc2ec424e792"
+  },
+  "ph-d/ph-d-124-74-sq-m-4-Up06hL.webp": {
+   "id": "1xpOjLCnf2VFEhYMyIQIZxx-i2MUp06hL",
+   "md5": "9262b32ce8db0e410d29ae333fe820f4"
+  },
+  "ph-d/ph-d-124-74-sq-m-5-YYMhWv.webp": {
+   "id": "1Ltbe0gPp5CoEszvYO4C2FpcIKmYYMhWv",
+   "md5": "9eed6e960750210cc238f428a4d944f4"
+  },
+  "ph-d/ph-d-124-74-sq-m-6-SfDzGb.webp": {
+   "id": "1L7godoIRsLQUC5olONDI2eLoanSfDzGb",
+   "md5": "063be7c6c43bd8e937eeaa0c7a552759"
+  },
+  "ph-d/ph-d-124-74-sq-m-7-r7pHD8.webp": {
+   "id": "1GK3_Y1MZAWb4h7LEtYFEoF8feZr7pHD8",
+   "md5": "99a1fb4390a3edd70595594c6b0cdef2"
+  },
+  "ph-d/type-d-KKCJw4.webp": {
+   "id": "1w9j3Hkb8pw5O0qc5VRGvfVMI9LKKCJw4",
+   "md5": "617a83c24c17b1a4dbd1d7c71b47d994"
+  },
+  "ph-e/ph-e-168-61-sq-m-1-fnIHCP.webp": {
+   "id": "1GShWlvqBJy7c0V3UalIWupB9VsfnIHCP",
+   "md5": "ab37d185e4bd0a9601a1027b500de4b9"
+  },
+  "ph-e/ph-e-168-61-sq-m-2-vYjlcZ.webp": {
+   "id": "19noZdfVCM-zfy6TZtGbJu_3aFWvYjlcZ",
+   "md5": "a97ad4872b213c5f06ba1f42229562ba"
+  },
+  "ph-e/ph-e-168-61-sq-m-3-KvgTgB.webp": {
+   "id": "1QLJsy8Pxoz67HlPJ3fRoyQjnv1KvgTgB",
+   "md5": "9d91f88dc8205be70e660741a5b3db60"
+  },
+  "ph-e/ph-e-168-61-sq-m-4-LiUB0i.webp": {
+   "id": "1XEkkHTjbAYdqooU_qgjPI-TI7CLiUB0i",
+   "md5": "b7a42922eeee124ab969b687a2372de6"
+  },
+  "ph-e/ph-e-168-61-sq-m-5-bf8MXk.webp": {
+   "id": "1-2k03l3zANjGy-bvDit25FJV3fbf8MXk",
+   "md5": "769283e5979d443e3aae5b524fec4e5a"
+  },
+  "ph-e/ph-e-168-61-sq-m-6-covvzT.webp": {
+   "id": "1pFKkDJwqD9p3Glo9hUzLJHuzcscovvzT",
+   "md5": "35689fc20a3125ad6b3b69d82165f19c"
+  },
+  "ph-e/ph-e-168-61-sq-m-7-lFYNH2.webp": {
+   "id": "1PSPeLFsJhkdm8sd7v1MHhNKkAPlFYNH2",
+   "md5": "9abbd6066f742e6366015fd7c7f747da"
+  },
+  "ph-e/ph-e-168-61-sq-m-8-vdACFr.webp": {
+   "id": "1Kj_xGAkW1zmWg7IdtY5AIn_voVvdACFr",
+   "md5": "71bfc8a0714c5905fbfb227c0bcd8e2c"
+  },
+  "ph-e/ph-e-168-61-sq-m-9-wOKSUY.webp": {
+   "id": "1o7aRmNBwKXqWjsxqF5kvyKVZi_wOKSUY",
+   "md5": "99211af4096c905a1ad36226a338436b"
+  },
+  "ph-e/ph-e-168-61-sq-m-10-hbKRAV.webp": {
+   "id": "1zzd4U1MIr7SiFktW65gqEEL0cZhbKRAV",
+   "md5": "da36a86c3f07953d49eab588183364b9"
+  },
+  "ph-e/ph-e-168-61-sq-m-11-OHMHMd.webp": {
+   "id": "18W1ALNzT-S29ij2JekGWf40Cw8OHMHMd",
+   "md5": "f8c94766b6de8c8ed1d5ec75c0abf686"
+  },
+  "ph-e/ph-e-168-61-sq-m-12-7YLOKO.webp": {
+   "id": "1uTAwHPhZxoe6-b9PWVzUONLSWv7YLOKO",
+   "md5": "512abb1656c8a1f83a00dd0e6af292ac"
+  },
+  "ph-e/ph-e-168-61-sq-m-13-BRkTMF.webp": {
+   "id": "1PquT4Bgqc7lXXpw8BjUo3kgVZQBRkTMF",
+   "md5": "93a9f2bd12eb15961810a4ad659a2e01"
+  },
+  "ph-e/ph-e-168-61-sq-m-14-F-VXEi.webp": {
+   "id": "1fGy9wQQGJ8dic3WYLFCiHsgzJhF-VXEi",
+   "md5": "09748b2a9387ac18cf4733a70d18d229"
+  },
+  "type-a1/type-a-29-87-sq-m-1-iQE0uF.webp": {
+   "id": "14VJyahzPzPBMlKyBSAkita3dR_iQE0uF",
+   "md5": "1e66a71685ef0153695f8781a247d1dd"
+  },
+  "type-a1/type-a-29-87-sq-m-2-sXwJaT.webp": {
+   "id": "1RmzEE83Nr4EJNrs-dUGtm1CB19sXwJaT",
+   "md5": "b717ded6894e06a2212299f9e6fc1037"
+  },
+  "type-a1/type-a-29-87-sq-m-3-6xd47b.webp": {
+   "id": "13xBCtj-4EJJB1uvzYCOTnAZudv6xd47b",
+   "md5": "132a23d3b2b3fb592c6fc2b5558b9426"
+  },
+  "type-a1/type-a-29-87-sq-m-4-Uq6mqz.webp": {
+   "id": "1Z4vG2iSd7FMLiJW4SSHBUtQ3IiUq6mqz",
+   "md5": "f9c6e8cd1b18143149d72fd594f7d9c3"
+  },
+  "type-a1/type-a-29-87-sq-m-5-PUj4qy.webp": {
+   "id": "1yyKqG11VYUKDw0_wmGbET8AQqkPUj4qy",
+   "md5": "4b70d6b762cc81d954bff323131328a8"
+  },
+  "type-a1/type-a-29-87-sq-m-6-uAUg5e.webp": {
+   "id": "19FFqoikgjaQZ6E72uuvCHRUWGyuAUg5e",
+   "md5": "6a175eae55168b322b128cd579899715"
+  },
+  "type-a2/type-a-31-11-sq-m-1-LfK4_u.webp": {
+   "id": "1EHTOs4JVrhuQ8CtPvAui-Qz71jLfK4_u",
+   "md5": "bb88d4e0df20ee518c53d4fbd1d60e66"
+  },
+  "type-a2/type-a-31-11-sq-m-2-oox_q5.webp": {
+   "id": "1O5SW_QBRZr6xWpWeujOIEDcfQqoox_q5",
+   "md5": "4d87ae15a46df218b99cf7405e881562"
+  },
+  "type-a2/type-a-31-11-sq-m-3-ZPX27K.webp": {
+   "id": "1jYUNL2sZgQZT7s7LKJgr-KLUuBZPX27K",
+   "md5": "741d11c04f167bce742096d1b48e125e"
+  },
+  "type-a2/type-a-31-11-sq-m-4-jbVA7Q.webp": {
+   "id": "12oGp4KA2NPRuJAArks-eCym970jbVA7Q",
+   "md5": "a3ccb2aba935231620c3ee22826d58a0"
+  },
+  "type-a2/type-a-31-11-sq-m-5-ZHgAKN.webp": {
+   "id": "1eaHMblG9u-eBgNToajyJEY5Lf1ZHgAKN",
+   "md5": "b26a023c99c6a21ad7321bc8bfeadf07"
+  },
+  "type-a2/type-a-31-11-sq-m-6-__NvzG.webp": {
+   "id": "1SbSyj9HOOqfBK48EVN4HJCGCt9__NvzG",
+   "md5": "ee088dceb39ae2504061143ce56614ad"
+  },
+  "type-a2/type-a-31-11-sq-m-7-pQoowt.webp": {
+   "id": "1ia1NwLRTrylTYbF7-mxJezi3UlpQoowt",
+   "md5": "29a666dcaa679ca147c6291138e85875"
+  },
+  "type-a3/type-a-42-30-sq-m-5-u4sNFE.webp": {
+   "id": "1VhDAGmBu_reRtovgI7Zr6-PUhcu4sNFE",
+   "md5": "819ec56fd3beb4ab7921f0ed31d0e3b0"
+  },
+  "type-a3/type-a-42-30-sq-m-1-hrsWpV.webp": {
+   "id": "1wfD-NKJfu7kjiWbHRzXP46zu_dhrsWpV",
+   "md5": "634491ae844f28f2b9a6f522bf11986f"
+  },
+  "type-a3/type-a-42-30-sq-m-2-ODHsC_.webp": {
+   "id": "1W1PKnYVHYGLIIgYrg7-gfwJ-D8ODHsC_",
+   "md5": "ad032c2e57eefcd529bf64ae4ab8cbce"
+  },
+  "type-a3/type-a-42-30-sq-m-3-MlLawH.webp": {
+   "id": "1Xa76eWfm3Eab41cSRV4421e7__MlLawH",
+   "md5": "e2e69e0629b0505fa60c853e79ce9f10"
+  },
+  "type-a3/type-a-42-30-sq-m-4-0pk4qR.webp": {
+   "id": "1kIpPtAzX0JXDIRDtUTl7s2FDSU0pk4qR",
+   "md5": "878de031c63bbe1eec82523aacdb842f"
+  },
+  "type-a3/type-a-42-30-sq-m-5-hKuzg4.webp": {
+   "id": "1hpiqweF6i7IS-p61LKHokPGqtKhKuzg4",
+   "md5": "3c2f156f9b422077ae67991d76d9783e"
+  },
+  "type-a3/type-a-42-30-sq-m-6-jLC9s4.webp": {
+   "id": "1VMH6Aqa1Kxs1z0JX_Wa0mAQUYmjLC9s4",
+   "md5": "8b96e3ebcd115fcbf11865d9860faa59"
+  },
+  "type-a4/type-a-50-27-sq-m-1-gC5WmR.webp": {
+   "id": "1gl3UK6oHMTpjCiVENraMCqIm__gC5WmR",
+   "md5": "5f58eb85c77534f48e34e2282372fadf"
+  },
+  "type-a4/type-a-50-27-sq-m-2-nKoFAW.webp": {
+   "id": "1aQBGevn02vC0rPN74bgTmXlRvVnKoFAW",
+   "md5": "75953c3029cfc4516701d0efa1a60d6b"
+  },
+  "type-a4/type-a-50-27-sq-m-3-mXQs6K.webp": {
+   "id": "16_YjGwq5C8DrPVNRAjugbPiP9wmXQs6K",
+   "md5": "748aebdbbb573a0a922666acd83ca3b1"
+  },
+  "type-a4/type-a-50-27-sq-m-4-Q0oaNP.webp": {
+   "id": "1d1vCfvBbm0zaTfz8PqbfNix-S9Q0oaNP",
+   "md5": "29ac8edc23150986099e170b1138ab18"
+  },
+  "type-a4/type-a-50-27-sq-m-5-JBpObc.webp": {
+   "id": "1ijE9ADXRSd9T0UwfxrxBcMba93JBpObc",
+   "md5": "037d37946307b59b13ab016a80b582a5"
+  },
+  "type-a4/type-a-50-27-sq-m-6-JBw2KX.webp": {
+   "id": "1kBQLiBl9zqM2OojThd-5MEjXHMJBw2KX",
+   "md5": "8b75f5a837e35f1ef680996ca6375244"
+  },
+  "type-a4/type-a-50-27-sq-m-7-Eu5sWG.webp": {
+   "id": "1lVrbuy5TaT29yIbY3809JnLztBEu5sWG",
+   "md5": "389cfe5ec91c5f5fe8e61e4c7af442b2"
+  },
+  "type-b1/type-b-49-83-sq-m-1-mBtKxg.webp": {
+   "id": "1mPwXpYJMcsO8B0Wz2Tpm5Kh7PVmBtKxg",
+   "md5": "fcc4b8ff4139afc030a42167d2c53458"
+  },
+  "type-b1/type-b-49-83-sq-m-2-78CUAk.webp": {
+   "id": "18CdyGzn89xS_x2x8-newBH68yG78CUAk",
+   "md5": "143de0c424549dea28780be1efac0a78"
+  },
+  "type-b1/type-b-49-83-sq-m-3-Q5IYvu.webp": {
+   "id": "14Sg9gJPVx54s74eZInkUSyxdGcQ5IYvu",
+   "md5": "34448f1d4aa57c7bafd04c1d6ad03641"
+  },
+  "type-b1/type-b-49-83-sq-m-4-cbWmZJ.webp": {
+   "id": "1hDuUOeYZpDeoSBgFqwZWUtDw4icbWmZJ",
+   "md5": "1cb41809b70863bc2a5399df6540fa6d"
+  },
+  "type-b1/type-b-49-83-sq-m-5-N9tjZ6.webp": {
+   "id": "1DgDpXP_kWiNXsl1aV0uHXV35pyN9tjZ6",
+   "md5": "895800dc3e377d7efb0dc9a795f68dc0"
+  },
+  "type-b1/type-b-49-83-sq-m-6-0gRrdg.webp": {
+   "id": "1tBI2QXi9TLZyCXiFgEmrSFoBft0gRrdg",
+   "md5": "12c8a05fe9ee8fe61077be4203b5bd8c"
+  },
+  "type-b2/type-b-57-25-sq-m-1-ENsbiL.webp": {
+   "id": "10-YzIL3PP6TIx0ymvxR2p1VjeHENsbiL",
+   "md5": "7df8476cc8942ebc73d65c39c5917731"
+  },
+  "type-b2/type-b-57-25-sq-m-2-6cvfw7.webp": {
+   "id": "1DE5ItOyIDCJo0JQN2Jlv_6ZDwE6cvfw7",
+   "md5": "56855b4270494644f92ae90d65616d5c"
+  },
+  "type-b2/type-b-57-25-sq-m-3-aD218V.webp": {
+   "id": "1IXjeEBuYEh98qYV8GIjeYlKcH0aD218V",
+   "md5": "fcf83e244c90bc1df9e0020a93984c87"
+  },
+  "type-b2/type-b-57-25-sq-m-4-UcwIXS.webp": {
+   "id": "1zGqgCiYo9Fdo39ycwO8BqYGw_7UcwIXS",
+   "md5": "a247bb17913b80f08a57bc00152e885c"
+  },
+  "type-b2/type-b-57-25-sq-m-5-xIgE7b.webp": {
+   "id": "14XuZg99aPrzGyeZVgha7vUiWeMxIgE7b",
+   "md5": "46b84da0a06c865e1c0f803af646c4a1"
+  },
+  "type-b2/type-b-57-25-sq-m-6-jh9Xyc.webp": {
+   "id": "10RWciriNeBtjfzJN8wOo0JXc2Jjh9Xyc",
+   "md5": "7ca4b262e1ae1c33a22a7f12d5f23932"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205402-yQR_40.webp": {
+   "id": "1hUTnTprXVUoag1JDtzEIM1oyhCyQR_40",
+   "md5": "4b373c6682e36c79f924de4b5c6e8130"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205419-MmZqIg.webp": {
+   "id": "1fQRvAgiddoFeT1Al909zSJ_D8pMmZqIg",
+   "md5": "b55fc5f37a09cec64d6497b56ce6bc5b"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205531-nXOioH.webp": {
+   "id": "1IHSWrk2J0P5PIORXrWf9tyz8JonXOioH",
+   "md5": "0af0278053acf7ba083a007cfc5e0e4f"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205627-yq_MUa.webp": {
+   "id": "1xlmz3edB5KDkoNYtZ_H0HwijpYyq_MUa",
+   "md5": "171bd28d4b527de0a4632a504cc5df9c"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205757-d9m03q.webp": {
+   "id": "1ZCVyyilQkz5OBih9e9m1ptYmdud9m03q",
+   "md5": "e7594cd47ec60157ba4de71404ffaab6"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205856-lgXVB9.webp": {
+   "id": "1QeAUZxrA7y3IiUGtEEY_lJyCOulgXVB9",
+   "md5": "30893beaeb8fcbef296d18e8dc9f9f48"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205939-_s5Fu3.webp": {
+   "id": "1LUOL9JmeZtHR8LmVLgysKnR_k5_s5Fu3",
+   "md5": "f017a21d348e71f8d358a22512aaa894"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210017-OyUWPU.webp": {
+   "id": "1LqkZVWh6tJNtXlWNeR7WeAPPHqOyUWPU",
+   "md5": "5d23acd3ca5083ee1e40214ee8bb82d1"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210104-9rHpTq.webp": {
+   "id": "1zQIYOKAi0ehPR2lNasnsVIYZRn9rHpTq",
+   "md5": "c9eaa46280a02c8856ca8db2fc51c4cd"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210149-8II-dX.webp": {
+   "id": "1aMUMf3vnyqpebta4g_PLh_P7w_8II-dX",
+   "md5": "1f3bd261e2c4ac9cad079a8d0feebb09"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210343-Fn4p8q.webp": {
+   "id": "1RLOPT8IzQZyyez7BOvG-frAA4UFn4p8q",
+   "md5": "b7b3b0545a70eab31ceeb00de37783af"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210431-JMInv_.webp": {
+   "id": "1ts69qPXxnXU19-A_tcLxLr6YjDJMInv_",
+   "md5": "8bb8a087ad511dc7160f8b6921099cb0"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210525-Prd06Y.webp": {
+   "id": "1U2DKLhSjB-uD3TS5qAcRkd1iTBPrd06Y",
+   "md5": "7fa7c0e94b26e6cf45fcead0628b3d3a"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210802-_5_wha.webp": {
+   "id": "1ojACM7UM7NK4IBm2AvSNWfT3mx_5_wha",
+   "md5": "ea90b7ac4d130af564c3369818433c48"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210844-Dc1uLo.webp": {
+   "id": "1pUFEslLg8apfKDE2jOuP78dvtODc1uLo",
+   "md5": "c2ef0c92912f48526360127ca724d10d"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210954-AYGg6O.webp": {
+   "id": "1Lw35CVlrMIS8LQL0SrqlFiU4i0AYGg6O",
+   "md5": "ed4eacbd124ee2cd97774950a5a44733"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-211020--AAPFn.webp": {
+   "id": "1j4Pub3_jEnEB-C1ZW__xZxqNN2-AAPFn",
+   "md5": "34229da53d1160b6bc7c6da06e6f05ea"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-211133-KDJ5n-.webp": {
+   "id": "1b4YQ8bBbpiM5d0MAcBsnlN7k69KDJ5n-",
+   "md5": "6d159af7fec0a41d054336ba107c26b2"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-211334-Otxg87.webp": {
+   "id": "1cMLrCIB-7saQMYFm_Gp_1F86ZOOtxg87",
+   "md5": "0a48764603b227bf17c004444682829d"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-bathroom-rWvjcg.webp": {
+   "id": "1G5RK3u8cvvuX0DLdb13-o7ejFyrWvjcg",
+   "md5": "0b2069fdd5ba75e1be8f01e3e0d3480c"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-bedroom-1-BnZjWj.webp": {
+   "id": "1WufrhpE4LKDEBf7TlrZCXFWhluBnZjWj",
+   "md5": "abd700945ebc0cf0a9e9e9e142c7778d"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-bedroom-0bmEJu.webp": {
+   "id": "1o2S5HDBnAFUeM6Uk-ocUcyXeh_0bmEJu",
+   "md5": "d9b0f966f4d3c5d8a91cfdeedee574d8"
+  },
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-living-room-ic_CMX.webp": {
+   "id": "1pcl4zDLLTT-04JDLTPpava1i10ic_CMX",
+   "md5": "e1c7c83cf6de440015a09988e6ef4910"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-211929-Y_GQkI.webp": {
+   "id": "1adx8gG_BlnZMcPUWvA4Ir738sQY_GQkI",
+   "md5": "29402b47f75e578c40693c9282531914"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212040-NIYhx1.webp": {
+   "id": "1hv5sHdQcbL31EGiT52iOMn022nNIYhx1",
+   "md5": "1b455715e3e8b734bcecc39b0250eb8d"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212128-fQzJEu.webp": {
+   "id": "1-EL5xiVzrrkHXJYuGIgzhi0oXMfQzJEu",
+   "md5": "b3998244f5668c866ef0a0a2b2c6eba6"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212238-8APTOi.webp": {
+   "id": "1mIqkRo__oRviER77l5XL2UZqkV8APTOi",
+   "md5": "8d59ac6baf156291d569a7f947867320"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212315-AqLduR.webp": {
+   "id": "1m3GvPPHACPMWRGH9e6q35CeUvdAqLduR",
+   "md5": "28bfa93b2705d281cf0254efdb8972a0"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212427-BucnT2.webp": {
+   "id": "1LkSrWrvqwdSjYPcjpTGyuKJSdLBucnT2",
+   "md5": "7b2b6d0683e75a9f9a48e1a1b576fa27"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212526-CfeUZl.webp": {
+   "id": "1pc8n_keGFqHn7uiqGGO5kr8f7OCfeUZl",
+   "md5": "95968a2ad83603bdb23f3e6dc3eb3c9b"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212701-pW1TKU.webp": {
+   "id": "15gn-ACXitX40gOCIE-ck4rc5GbpW1TKU",
+   "md5": "d348f568ac92c18e98084bc68380fd15"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212801-DFzRNF.webp": {
+   "id": "15_9obQbh87pbV3z1SQwCUv9dd-DFzRNF",
+   "md5": "f5007b0056acec737ad2dbfd31f72330"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212847-ukHuTm.webp": {
+   "id": "1LDPo1T0pp26DOLprDw8dpj_NPdukHuTm",
+   "md5": "3dbb113c706192669abb30dd26766480"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212932-qriEEF.webp": {
+   "id": "1qwuQly5UAZa9afozfK6FPPwJRXqriEEF",
+   "md5": "5d6acff5d8a8d2db495d2bc07b3f69b1"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212949-Q1hdCG.webp": {
+   "id": "1rjuIY2UdnYiXGOuWXUKijSVaY4Q1hdCG",
+   "md5": "8f516ede81c7d0c634832f0e39455a8a"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213106-ytk4JE.webp": {
+   "id": "1lwz8MUXkzQQ1MfHWlofnue4i4Nytk4JE",
+   "md5": "3552bcccf93a299a03be5c081b41af70"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213133-cAX0P8.webp": {
+   "id": "1kGzuIc6hBQLz8pFQcvbcIFXPKNcAX0P8",
+   "md5": "736a176d751282a04594652820916316"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213310-Wgsnny.webp": {
+   "id": "13UkEsaVhglhpjt4ZhQ53eS5Tr6Wgsnny",
+   "md5": "4db7ddb1aebaa58900bd38b542bcfeb4"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213456-xzYiFn.webp": {
+   "id": "1KjwlFjrvlbaRXBe7IlWda5ahfrxzYiFn",
+   "md5": "b50705c112f3b631729e11946fac7403"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213522-yF7nTc.webp": {
+   "id": "1t6xZTIWrYSm3UvHO1_7L7awmeiyF7nTc",
+   "md5": "e0de7a64c6caed4e1cde0c74f50377f4"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213600-MPWqSf.webp": {
+   "id": "16b0Hzifkp0Niq2w07hMqHzb-P4MPWqSf",
+   "md5": "305077d56d3fc8957c936fba09af8417"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213722-t4V0kj.webp": {
+   "id": "1k6RinfPX7DufPXFAuBndz2j7_Ot4V0kj",
+   "md5": "4d997d0820119d70a61ee7f3468aa06f"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213806-mUmYUx.webp": {
+   "id": "1jytLJDp2X64R47OsWBFOxaAWEGmUmYUx",
+   "md5": "295f13632c10a508ab026ffbd969cac5"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-bathroom-1-BVrRos.webp": {
+   "id": "1nt3u3Pqhprj9nj_uBC6eCgvLn0BVrRos",
+   "md5": "9f7f9cc78c01ffb871548cda2c923926"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-bathroom-9_8Zk2.webp": {
+   "id": "1Vc-5zbms7WNlG3ws7FvSbKxqJK9_8Zk2",
+   "md5": "ff13e8f1d9b8c7c142fe2be7501be789"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-bedroom-MeMfr0.webp": {
+   "id": "142snN9cfEZfkS3j9yaPlzLvaD5MeMfr0",
+   "md5": "abd5689602e3e161d447d1044e88675d"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-living-room-1-TVq1Hd.webp": {
+   "id": "1AOXcyZCbvYMSY9-pEqTWIsYLL-TVq1Hd",
+   "md5": "4e2d7308b799fbe524ae512b9181eadc"
+  },
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-living-room-q36DlY.webp": {
+   "id": "111S31FeOVud_07po1zI532R3Qqq36DlY",
+   "md5": "5cb1d218bd1ba4f9d0e139a9c75b5ee9"
+  },
+  "master-plan/facilities-the-element-jAVLVj.webp": {
+   "id": "1Th4t9LUH_VCauVGvUwY-wPqdeAjAVLVj",
+   "md5": "e434b89466ccf1216ab79636554e6016"
+  },
+  "master-plan/master-plan-the-element-sNZIaQ.webp": {
+   "id": "1-nAsQaNpoWElrkTEafBilmcqM6sNZIaQ",
+   "md5": "97205d2d361f64618877af79f4debc5f"
+  },
+  "master-plan/sale-kit-the-element-update-012-otbo5f.webp": {
+   "id": "1l5cGREfKSpBJodCaMxtTKGMMZ5otbo5f",
+   "md5": "f6c662333591b5ea8cd7994bbc5b2859"
+  },
+  "master-plan/the-element-3-6th-floor-plan-pHJp0J.webp": {
+   "id": "1yTFapVMQhwM5Bee3RTsSel7aShpHJp0J",
+   "md5": "620373f5f96a6759b1b9c618e1ad54ae"
+  },
+  "master-plan/the-element-7th-floor-plan-Csouvh.webp": {
+   "id": "1cvi4SRXtGrajB4FYJ7daV1G2h2Csouvh",
+   "md5": "75deb6633599b175001f316e9c9f7e60"
+  }
+ },
+ "order": [
+  "external/anocha-gym-cafe-healthy-fruit-3-a07q_z.webp",
+  "external/entrance-cgwc6B.webp",
+  "external/overview-1-kb6dVM.webp",
+  "external/overview-tennis-court-Rw0ykw.webp",
+  "external/poolside-1-sY0ErE.webp",
+  "external/poolside-2-Y-aMDg.webp",
+  "facilities/beauty-salon-nail-spa-1-6dDysb.webp",
+  "facilities/beauty-salon-nail-spa-3-d3-ozJ.webp",
+  "facilities/beauty-salon-nail-spa-2-ZKCOh3.webp",
+  "facilities/beauty-salon-nail-spa-4-71BESI.webp",
+  "facilities/beauty-salon-nail-space-with-massage-KiF0zs.webp",
+  "facilities/business-hub-1-yu7vRc.webp",
+  "facilities/business-hub-2-o1i85P.webp",
+  "facilities/business-hub-3-yuoa_E.webp",
+  "facilities/business-hub-4-zYwHhz.webp",
+  "facilities/business-hub-5-KfDttF.webp",
+  "facilities/cafe-1-5kRUKT.webp",
+  "facilities/cafe-2-ixxhxm.webp",
+  "facilities/cafe-3-HBA0er.webp",
+  "facilities/cafe-4-2Bnba5.webp",
+  "facilities/co-kitchen-space-1-aVrGfD.webp",
+  "facilities/co-kitchen-space-2-59QnPH.webp",
+  "facilities/co-kitchen-space-3-g_-yeT.webp",
+  "facilities/co-kitchen-space-4-I-8fFq.webp",
+  "facilities/fitness-centre-1-KBn2Ta.webp",
+  "facilities/fitness-centre-2-B_h3hc.webp",
+  "facilities/kids-playground-1-aU7HU4.webp",
+  "facilities/kids-playground-2-3xOcM7.webp",
+  "facilities/kids-playground-3-9NEVgn.webp",
+  "facilities/kids-playground-4-FW06Xq.webp",
+  "facilities/lobby-1-K-js-5.webp",
+  "facilities/lobby-2-g81GWQ.webp",
+  "facilities/muay-thai-boxing-gym-1-Jt0jsv.webp",
+  "facilities/muay-thai-boxing-gym-2-Jvy7My.webp",
+  "facilities/pool-1-tV9c_F.webp",
+  "facilities/sauna-1-xkiwtM.webp",
+  "facilities/sauna-2-pxFBYS.webp",
+  "facilities/sauna-3-P3K4J0.webp",
+  "ph-c1/ph-c-74-15-sq-m-1-noLxJW.webp",
+  "ph-c1/ph-c-74-15-sq-m-2-4_q3wo.webp",
+  "ph-c1/ph-c-74-15-sq-m-3-3REPNL.webp",
+  "ph-c1/ph-c-74-15-sq-m-4-Ao3ixq.webp",
+  "ph-c1/ph-c-74-15-sq-m-5-Y_hinT.webp",
+  "ph-c2/ph-c-92-61-sq-m-1-Wx4vPJ.webp",
+  "ph-c2/ph-c-92-61-sq-m-2-rGsQk4.webp",
+  "ph-c2/ph-c-92-61-sq-m-3-KCz8l-.webp",
+  "ph-c2/ph-c-92-61-sq-m-4-aGWvqL.webp",
+  "ph-c2/ph-c-92-61-sq-m-5-tgwzxF.webp",
+  "ph-c2/ph-c-92-61-sq-m-6-YnNqj8.webp",
+  "ph-c2/ph-c-92-61-sq-m-7-XRy1rM.webp",
+  "ph-d/ph-d-124-74-sq-m-1-PPopZz.webp",
+  "ph-d/ph-d-124-74-sq-m-2-xJPz2l.webp",
+  "ph-d/ph-d-124-74-sq-m-3-7rQFMF.webp",
+  "ph-d/ph-d-124-74-sq-m-4-Up06hL.webp",
+  "ph-d/ph-d-124-74-sq-m-5-YYMhWv.webp",
+  "ph-d/ph-d-124-74-sq-m-6-SfDzGb.webp",
+  "ph-d/ph-d-124-74-sq-m-7-r7pHD8.webp",
+  "ph-d/type-d-KKCJw4.webp",
+  "ph-e/ph-e-168-61-sq-m-1-fnIHCP.webp",
+  "ph-e/ph-e-168-61-sq-m-2-vYjlcZ.webp",
+  "ph-e/ph-e-168-61-sq-m-3-KvgTgB.webp",
+  "ph-e/ph-e-168-61-sq-m-4-LiUB0i.webp",
+  "ph-e/ph-e-168-61-sq-m-5-bf8MXk.webp",
+  "ph-e/ph-e-168-61-sq-m-6-covvzT.webp",
+  "ph-e/ph-e-168-61-sq-m-7-lFYNH2.webp",
+  "ph-e/ph-e-168-61-sq-m-8-vdACFr.webp",
+  "ph-e/ph-e-168-61-sq-m-9-wOKSUY.webp",
+  "ph-e/ph-e-168-61-sq-m-10-hbKRAV.webp",
+  "ph-e/ph-e-168-61-sq-m-11-OHMHMd.webp",
+  "ph-e/ph-e-168-61-sq-m-12-7YLOKO.webp",
+  "ph-e/ph-e-168-61-sq-m-13-BRkTMF.webp",
+  "ph-e/ph-e-168-61-sq-m-14-F-VXEi.webp",
+  "type-a1/type-a-29-87-sq-m-1-iQE0uF.webp",
+  "type-a1/type-a-29-87-sq-m-2-sXwJaT.webp",
+  "type-a1/type-a-29-87-sq-m-3-6xd47b.webp",
+  "type-a1/type-a-29-87-sq-m-4-Uq6mqz.webp",
+  "type-a1/type-a-29-87-sq-m-5-PUj4qy.webp",
+  "type-a1/type-a-29-87-sq-m-6-uAUg5e.webp",
+  "type-a2/type-a-31-11-sq-m-1-LfK4_u.webp",
+  "type-a2/type-a-31-11-sq-m-2-oox_q5.webp",
+  "type-a2/type-a-31-11-sq-m-3-ZPX27K.webp",
+  "type-a2/type-a-31-11-sq-m-4-jbVA7Q.webp",
+  "type-a2/type-a-31-11-sq-m-5-ZHgAKN.webp",
+  "type-a2/type-a-31-11-sq-m-6-__NvzG.webp",
+  "type-a2/type-a-31-11-sq-m-7-pQoowt.webp",
+  "type-a3/type-a-42-30-sq-m-5-u4sNFE.webp",
+  "type-a3/type-a-42-30-sq-m-1-hrsWpV.webp",
+  "type-a3/type-a-42-30-sq-m-2-ODHsC_.webp",
+  "type-a3/type-a-42-30-sq-m-3-MlLawH.webp",
+  "type-a3/type-a-42-30-sq-m-4-0pk4qR.webp",
+  "type-a3/type-a-42-30-sq-m-5-hKuzg4.webp",
+  "type-a3/type-a-42-30-sq-m-6-jLC9s4.webp",
+  "type-a4/type-a-50-27-sq-m-1-gC5WmR.webp",
+  "type-a4/type-a-50-27-sq-m-2-nKoFAW.webp",
+  "type-a4/type-a-50-27-sq-m-3-mXQs6K.webp",
+  "type-a4/type-a-50-27-sq-m-4-Q0oaNP.webp",
+  "type-a4/type-a-50-27-sq-m-5-JBpObc.webp",
+  "type-a4/type-a-50-27-sq-m-6-JBw2KX.webp",
+  "type-a4/type-a-50-27-sq-m-7-Eu5sWG.webp",
+  "type-b1/type-b-49-83-sq-m-1-mBtKxg.webp",
+  "type-b1/type-b-49-83-sq-m-2-78CUAk.webp",
+  "type-b1/type-b-49-83-sq-m-3-Q5IYvu.webp",
+  "type-b1/type-b-49-83-sq-m-4-cbWmZJ.webp",
+  "type-b1/type-b-49-83-sq-m-5-N9tjZ6.webp",
+  "type-b1/type-b-49-83-sq-m-6-0gRrdg.webp",
+  "type-b2/type-b-57-25-sq-m-1-ENsbiL.webp",
+  "type-b2/type-b-57-25-sq-m-2-6cvfw7.webp",
+  "type-b2/type-b-57-25-sq-m-3-aD218V.webp",
+  "type-b2/type-b-57-25-sq-m-4-UcwIXS.webp",
+  "type-b2/type-b-57-25-sq-m-5-xIgE7b.webp",
+  "type-b2/type-b-57-25-sq-m-6-jh9Xyc.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205402-yQR_40.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205419-MmZqIg.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205531-nXOioH.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205627-yq_MUa.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205757-d9m03q.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205856-lgXVB9.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-205939-_s5Fu3.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210017-OyUWPU.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210104-9rHpTq.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210149-8II-dX.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210343-Fn4p8q.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210431-JMInv_.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210525-Prd06Y.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210802-_5_wha.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210844-Dc1uLo.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-210954-AYGg6O.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-211020--AAPFn.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-211133-KDJ5n-.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-12152024-211334-Otxg87.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-bathroom-rWvjcg.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-bedroom-1-BnZjWj.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-bedroom-0bmEJu.webp",
+  "sales-gallery/sales-gallery-1-bed-29-87m2/the-element-1-bed-2987m2-living-room-ic_CMX.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-211929-Y_GQkI.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212040-NIYhx1.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212128-fQzJEu.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212238-8APTOi.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212315-AqLduR.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212427-BucnT2.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212526-CfeUZl.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212701-pW1TKU.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212801-DFzRNF.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212847-ukHuTm.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212932-qriEEF.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-212949-Q1hdCG.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213106-ytk4JE.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213133-cAX0P8.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213310-Wgsnny.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213456-xzYiFn.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213522-yF7nTc.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213600-MPWqSf.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213722-t4V0kj.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-12152024-213806-mUmYUx.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-bathroom-1-BVrRos.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-bathroom-9_8Zk2.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-bedroom-MeMfr0.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-living-room-1-TVq1Hd.webp",
+  "sales-gallery/sales-gallery-2-bed-49-83m2/the-element-2-living-room-q36DlY.webp",
+  "master-plan/facilities-the-element-jAVLVj.webp",
+  "master-plan/master-plan-the-element-sNZIaQ.webp",
+  "master-plan/sale-kit-the-element-update-012-otbo5f.webp",
+  "master-plan/the-element-3-6th-floor-plan-pHJp0J.webp",
+  "master-plan/the-element-7th-floor-plan-Csouvh.webp"
+ ]
+}
